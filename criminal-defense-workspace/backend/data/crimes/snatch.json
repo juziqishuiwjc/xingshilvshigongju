@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "crime_id": "snatch",
+    "crime_name": "抢夺罪",
+    "category": "财产犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十四）",
+    "description": "抢夺公私财物，数额较大的，或者多次抢夺的"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第267条",
+    "《最高人民法院、最高人民检察院关于办理抢夺刑事案件适用法律若干问题的解释》（2013年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十四）抢夺罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "抢夺1200元以上不满4万元，或者2年内3次抢夺",
+      "min_amount": 1200,
+      "max_amount": 40000,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 1000,
+      "fine_max": 50000,
+      "fine_description": "并处1000元以上5万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "抢夺4万元以上不满30万元",
+      "min_amount": 40000,
+      "max_amount": 300000,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 10000,
+      "fine_max": 100000,
+      "fine_description": "并处1万元以上10万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "抢夺30万元以上",
+      "min_amount": 300000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 144,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "multiple_snatch",
+      "name": "2年内3次以上抢夺",
+      "type": "犯罪次数",
+      "description": "2年内3次以上抢夺",
+      "sentencing_impact": "超过3次的次数作为增加刑罚量的事实",
+      "legal_basis": "《江西省细则》（十四）1.(1)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "vehicle_snatch",
+      "name": "驾驶机动车抢夺",
+      "type": "犯罪手段",
+      "description": "驾驶机动车、非机动车抢夺",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十四）3.(1)"
+    },
+    {
+      "id": "organize_minor",
+      "name": "组织、控制未成年人抢夺",
+      "type": "犯罪手段",
+      "description": "组织、控制未成年人抢夺",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十四）3.(1)"
+    },
+    {
+      "id": "snatch_vulnerable",
+      "name": "抢夺老年人、未成年人、残疾人、孕妇等弱势人员财物",
+      "type": "犯罪对象",
+      "description": "抢夺老年人、未成年人、残疾人、孕妇等弱势人员财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十四）3.(1)"
+    },
+    {
+      "id": "hospital_church",
+      "name": "在医院、幼儿园、学校等人流密集场所抢夺",
+      "type": "犯罪地点",
+      "description": "在医院、幼儿园、学校等人流密集场所抢夺",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十四）3.(1)"
+    },
+    {
+      "id": "for_gambling",
+      "name": "为吸毒、赌博等违法活动而抢夺",
+      "type": "犯罪目的",
+      "description": "为吸毒、赌博等违法活动而抢夺",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十四）3.(2)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "victim_fault",
+      "name": "被害人对抢夺的发生存在过错",
+      "type": "从轻情节",
+      "description": "被害人对抢夺的发生存在过错",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十四）4.(1)",
+      "notes": "根据被害人过错程度和案件其他情况，可以减少基准刑的20%以下"
+    },
+    {
+      "id": "financial_need",
+      "name": "因生活所迫、学习、治病急需而抢夺",
+      "type": "从轻情节",
+      "description": "因生活所迫、学习、治病急需而抢夺",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十四）4.(2)"
+    },
+    {
+      "id": "family_snatch",
+      "name": "抢夺近亲属财物，认定为犯罪的",
+      "type": "从轻情节",
+      "description": "抢夺近亲属的财物，认定为犯罪的",
+      "adjustment_min": 0.10,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（十四）4.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "积极退赔全部或者大部分赃款赃物，并取得被害人谅解的",
+      "共同犯罪中没有参与分赃或者获赃较少且不是主犯的",
+      "被害人对抢夺的发生存在过错的",
+      "抢夺近亲属的财物，获得被害人谅解的"
+    ],
+    "generally_not_apply": [
+      "驾驶机动车、非机动车抢夺的",
+      "组织、控制未成年人抢夺的",
+      "抢夺老年人、未成年人、残疾人、孕妇等弱势人员财物的",
+      "在医院、幼儿园、学校等人流密集场所抢夺的",
+      "曾因抢夺受过刑事处罚或者一年内受过行政拘留的"
+    ],
+    "never_apply": [
+      "累犯"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "multiplier_min": 1.0,
+      "multiplier_max": 2.0,
+      "min_amount": 1000,
+      "description": "单处罚金，一般应在抢夺数额一倍以上二倍以下判处，最低不得少于1000元"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 1000,
+          "fine_max": 50000,
+          "description": "判处三年以下有期徒刑、拘役或者管制的，一般并处1000元以上5万元以下罚金"
+        },
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 120,
+          "fine_min": 10000,
+          "fine_max": 100000,
+          "description": "判处三年以上十年以下有期徒刑的，一般并处1万元以上10万元以下罚金"
+        },
+        {
+          "sentence_range_min": 120,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处十年以上有期徒刑的，一般并处5万元以上50万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "多次抢夺，数额达到较大以上的，以抢夺数额确定量刑起点，抢夺次数可以作为调节基准刑的量刑情节",
+    "数额未达到较大的，以抢夺次数确定量刑起点，超过三次的次数作为增加刑罚量的事实",
+    "携带凶器抢夺的，依照抢劫罪定罪处罚"
+  ]
+}

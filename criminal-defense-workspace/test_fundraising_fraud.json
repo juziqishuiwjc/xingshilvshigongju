@@ -1,0 +1,11 @@
+{
+  "crime_id": "fundraising_fraud",
+  "case_data": {
+    "crime_amount": 300000,
+    "mitigating_factors": [
+      {"id": "partial_return"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

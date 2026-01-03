@@ -1,0 +1,216 @@
+{
+  "meta": {
+    "crime_id": "fundraising_fraud",
+    "crime_name": "集资诈骗罪",
+    "category": "经济犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（三）",
+    "description": "以非法占有为目的，使用诈骗方法非法集资"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第192条",
+    "《最高人民法院关于审理非法集资刑事案件具体应用法律若干问题的解释》（2010年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（三）集资诈骗罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "集资诈骗10万元以上不满50万元",
+      "min_amount": 100000,
+      "max_amount": 500000,
+      "sentence_min": 0,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 20000,
+      "fine_max": 200000,
+      "fine_description": "并处2万元以上20万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "集资诈骗50万元以上不满500万元",
+      "min_amount": 500000,
+      "max_amount": 5000000,
+      "sentence_min": 60,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "集资诈骗500万元以上，或造成特别重大损失",
+      "min_amount": 5000000,
+      "max_amount": null,
+      "sentence_min": 180,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "max",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金，或没收财产",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "fraud_amount",
+      "name": "集资诈骗数额",
+      "type": "犯罪数额",
+      "description": "每增加50万元",
+      "sentencing_impact": "增加2-4个月刑期",
+      "legal_basis": "《江西省细则》（三）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "集资对象人数",
+      "type": "犯罪对象",
+      "description": "每增加50人",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（三）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "fraud_elderly",
+      "name": "诈骗老年人集资款",
+      "type": "犯罪对象",
+      "description": "集资诈骗老年人、残疾人的",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（三）3.(1)"
+    },
+    {
+      "id": "public_funds",
+      "name": "诈骗救灾、抢险、防汛、优抚、扶贫、移民、救济、医疗款物",
+      "type": "犯罪对象",
+      "description": "集资诈骗救灾、抢险、扶贫、医疗款物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（三）3.(1)"
+    },
+    {
+      "id": "media_publicity",
+      "name": "通过公开宣传手段向不特定对象集资",
+      "type": "犯罪手段",
+      "description": "通过媒体、推介会、传单、手机短信等途径向社会公开宣传",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（三）3.(1)"
+    },
+    {
+      "id": "evade_return",
+      "name": "拒不退还集资款",
+      "type": "事后态度",
+      "description": "拒不退还集资款及利息",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（三）3.(1)"
+    },
+    {
+      "id": "criminal_record",
+      "name": "曾因非法集资受过刑事处罚",
+      "type": "前科劣迹",
+      "description": "曾因非法集资受过刑事处罚或者二年内受过行政处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（三）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "partial_return",
+      "name": "部分退还集资款",
+      "type": "从轻情节",
+      "description": "在提起公诉前部分退还集资款及利息",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（三）4.(1)"
+    },
+    {
+      "id": "victim_forgiveness",
+      "name": "取得集资参与人谅解",
+      "type": "从轻情节",
+      "description": "取得集资参与人谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（三）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "集资诈骗数额较小（10万元以上不满30万元），且在提起公诉前全部退还集资款及利息的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "取得集资参与人谅解的"
+    ],
+    "generally_not_apply": [
+      "集资诈骗数额巨大（50万元以上）的",
+      "诈骗老年人、残疾人集资款的",
+      "诈骗救灾、抢险、扶贫、医疗款物的",
+      "拒不退还集资款的",
+      "曾因非法集资受过刑事处罚的"
+    ],
+    "never_apply": [
+      "累犯",
+      "集资诈骗数额特别巨大（500万元以上）的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "集资诈骗罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 60,
+          "fine_min": 20000,
+          "fine_max": 200000,
+          "description": "判处五年以下有期徒刑的，并处2万元以上20万元以下罚金"
+        },
+        {
+          "sentence_range_min": 60,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处五年以上有期徒刑的，并处5万元以上50万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "集资诈骗罪与非法吸收公众存款罪的区别在于是否具有非法占有的目的",
+    "使用诈骗方法非法集资，具有下列情形之一的，可以认定为'以非法占有为目的'：（1）集资后不用于生产经营活动或者用于生产经营活动与筹集资金规模明显不成比例，致使集资款不能返还的；（2）肆意挥霍集资款，致使集资款不能返还的；（3）携带集资款逃匿的；（4）将集资款用于违法犯罪活动的；（5）抽逃、转移资金、隐匿财产，逃避返还资金的；（6）隐匿、销毁账目，或者搞假破产、假倒闭，逃避返还资金的；（7）拒不交代资金去向，逃避返还资金的"
+  ]
+}

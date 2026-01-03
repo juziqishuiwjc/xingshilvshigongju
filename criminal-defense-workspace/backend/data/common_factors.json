@@ -1,0 +1,567 @@
+{
+  "version": "1.0",
+  "effective_date": "2022-11-23",
+  "source": "江西省高级人民法院关于常见犯罪的量刑指导意见实施细则",
+  "description": "通用量刑情节配置（适用于所有罪名）",
+
+  "mitigating_factors": [
+    {
+      "id": "surrender",
+      "name": "自首",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "surrender_undetected",
+          "name": "犯罪事实和犯罪嫌疑人未被发觉，主动直接投案",
+          "adjustment_min": -0.40,
+          "adjustment_max": 0,
+          "recommended": -0.30,
+          "priority": 1,
+          "legal_basis": "《刑法》第67条，《江西省细则》三.(八).1"
+        },
+        {
+          "id": "surrender_before_investigation",
+          "name": "犯罪事实已被发觉，但未受调查讯问前投案",
+          "adjustment_min": -0.35,
+          "adjustment_max": 0,
+          "recommended": -0.25,
+          "priority": 2,
+          "legal_basis": "《江西省细则》三.(八).2"
+        },
+        {
+          "id": "surrender_after_detected",
+          "name": "犯罪事实和犯罪嫌疑人均已被发觉，主动投案",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "priority": 3,
+          "legal_basis": "《江西省细则》三.(八).3"
+        },
+        {
+          "id": "surrender_other_crime",
+          "name": "如实供述办案机关尚未掌握的不同种罪行（以自首论）",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(八).4"
+        },
+        {
+          "id": "surrender_family",
+          "name": "亲友规劝、陪同投案，或亲友送去投案",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(八).5"
+        },
+        {
+          "id": "surrender_suspicious",
+          "name": "仅因形迹可疑被盘问教育后主动交代",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(八).6"
+        },
+        {
+          "id": "surrender_escape",
+          "name": "归案后脱逃再投案、抗拒抓捕后再投案",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《江西省细则》三.(八).7"
+        },
+        {
+          "id": "surrender_minor_crime",
+          "name": "犯罪较轻的自首",
+          "adjustment_min": -1.00,
+          "adjustment_max": -0.40,
+          "recommended": -0.50,
+          "can_exempt": true,
+          "legal_basis": "《江西省细则》三.(八).9"
+        }
+      ],
+      "legal_basis": "《刑法》第67条：对于自首的犯罪分子，可以从轻或者减轻处罚",
+      "exclusive_with": ["confession", "plea_guilty"],
+      "notes": "不同自首情形的减刑比例不同，需根据具体情况选择"
+    },
+
+    {
+      "id": "meritorious_service",
+      "name": "立功",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "merit_general",
+          "name": "一般立功",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《刑法》第68条，《江西省细则》三.(十一).1"
+        },
+        {
+          "id": "merit_major",
+          "name": "重大立功",
+          "adjustment_min": -0.50,
+          "adjustment_max": -0.20,
+          "recommended": -0.35,
+          "can_exempt": true,
+          "legal_basis": "《江西省细则》三.(十一).2"
+        }
+      ],
+      "legal_basis": "《刑法》第68条：有立功表现的，可以从轻或者减轻处罚",
+      "notes": "重大立功或犯罪较轻的，可以减少50%以上或免除处罚"
+    },
+
+    {
+      "id": "confession",
+      "name": "坦白",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "confess_basic",
+          "name": "如实供述自己罪行和同案犯共同犯罪事实",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《江西省细则》三.(九).1"
+        },
+        {
+          "id": "confess_heavier",
+          "name": "如实供述司法机关尚未掌握的同种较重罪行",
+          "adjustment_min": -0.30,
+          "adjustment_max": -0.10,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(九).2"
+        },
+        {
+          "id": "confess_prevent",
+          "name": "因如实供述避免特别严重后果发生",
+          "adjustment_min": -0.50,
+          "adjustment_max": -0.30,
+          "recommended": -0.40,
+          "legal_basis": "《江西省细则》三.(九).3"
+        }
+      ],
+      "legal_basis": "《刑法》第67条第3款：犯罪嫌疑人虽不具有自首情节，但是如实供述自己罪行的，可以从轻处罚",
+      "exclusive_with": ["surrender", "plea_guilty"],
+      "notes": "与自首、认罪认罚不重复评价"
+    },
+
+    {
+      "id": "plea_guilty",
+      "name": "认罪认罚",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "plea_guilty_early",
+          "name": "侦查阶段认罪认罚",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.25,
+          "legal_basis": "《刑事诉讼法》第15条，《江西省细则》三.(十六)"
+        },
+        {
+          "id": "plea_guilty_middle",
+          "name": "审查起诉阶段认罪认罚",
+          "adjustment_min": -0.25,
+          "adjustment_max": 0,
+          "recommended": -0.20
+        },
+        {
+          "id": "plea_guilty_late",
+          "name": "审判阶段认罪认罚",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15
+        }
+      ],
+      "legal_basis": "《刑事诉讼法》第15条：犯罪嫌疑人、被告人自愿如实供述自己的罪行，承认指控的犯罪事实，愿意接受处罚的，可以依法从宽处理",
+      "exclusive_with": ["surrender", "confession", "court_confession"],
+      "notes": "与自首、坦白、当庭自愿认罪不重复评价"
+    },
+
+    {
+      "id": "court_confession",
+      "name": "当庭自愿认罪",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "adjustment_min": -0.10,
+      "adjustment_max": 0,
+      "recommended": -0.08,
+      "legal_basis": "《江西省细则》三.(十)",
+      "exclusive_with": ["surrender", "confession", "plea_guilty"],
+      "notes": "依法认定自首、坦白或者认罪认罚的除外"
+    },
+
+    {
+      "id": "return_stolen",
+      "name": "退赃退赔",
+      "type": "量刑情节",
+      "category": "弥补损失",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "return_full_no_loss",
+          "name": "积极配合办案机关追赃、退赃，足额退赔，未给被害人造成经济损失",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.25,
+          "legal_basis": "《江西省细则》三.(十二).1"
+        },
+        {
+          "id": "return_minor_loss",
+          "name": "积极配合办案机关追赃、退赃，给被害人造成较小损失",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《江西省细则》三.(十二).2"
+        },
+        {
+          "id": "return_partial",
+          "name": "积极配合办案机关追缴赃款，未造成被害人损失",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《江西省细则》三.(十二).3"
+        }
+      ],
+      "legal_basis": "《量刑指导意见》第10条：对于退赃、退赔的，可以减少基准刑的30%以下",
+      "exclusive_with": ["compensation"],
+      "notes": "抢劫等严重危害社会治安犯罪从严掌握，减少比例不超过10%"
+    },
+
+    {
+      "id": "compensation",
+      "name": "赔偿谅解",
+      "type": "量刑情节",
+      "category": "弥补损失",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "compensation_with_forgiveness",
+          "name": "积极赔偿且取得谅解",
+          "adjustment_min": -0.40,
+          "adjustment_max": 0,
+          "recommended": -0.30,
+          "legal_basis": "《江西省细则》三.(十三).1"
+        },
+        {
+          "id": "compensation_no_forgiveness",
+          "name": "积极赔偿但没有取得谅解",
+          "adjustment_min": -0.30,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(十三).2"
+        },
+        {
+          "id": "forgiveness_no_compensation",
+          "name": "没有赔偿但取得谅解",
+          "adjustment_min": -0.20,
+          "adjustment_max": 0,
+          "recommended": -0.15,
+          "legal_basis": "《江西省细则》三.(十三).3"
+        }
+      ],
+      "legal_basis": "《量刑指导意见》第11条：对于积极赔偿被害人经济损失并取得谅解的，可以减少基准刑的40%以下",
+      "exclusive_with": ["return_stolen"],
+      "notes": "对抢劫、强奸等严重危害社会治安犯罪的，应从严掌握"
+    },
+
+    {
+      "id": "criminal_reconciliation",
+      "name": "刑事和解",
+      "type": "量刑情节",
+      "category": "弥补损失",
+      "adjustment_min": -0.50,
+      "adjustment_max": 0,
+      "recommended": -0.40,
+      "can_exempt": true,
+      "legal_basis": "《刑事诉讼法》第288条，《江西省细则》三.(十四)",
+      "notes": "犯罪较轻的，可以减少50%以上或者依法免除处罚"
+    },
+
+    {
+      "id": "good_behavior_in_custody",
+      "name": "羁押期间表现好",
+      "type": "量刑情节",
+      "category": "悔罪表现",
+      "adjustment_min": -0.10,
+      "adjustment_max": 0,
+      "recommended": -0.08,
+      "legal_basis": "《江西省细则》三.(十五)"
+    },
+
+    {
+      "id": "rescue_victim",
+      "name": "犯罪后积极救助被害人",
+      "type": "量刑情节",
+      "category": "弥补损失",
+      "adjustment_min": -0.25,
+      "adjustment_max": 0,
+      "recommended": -0.20,
+      "legal_basis": "《江西省细则》三.(十七)",
+      "notes": "系法定义务的除外"
+    },
+
+    {
+      "id": "minor",
+      "name": "未成年人犯罪",
+      "type": "主体情节",
+      "category": "主体特殊",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "age_12_16",
+          "name": "已满12周岁不满16周岁",
+          "adjustment_min": -0.60,
+          "adjustment_max": -0.30,
+          "recommended": -0.45,
+          "can_exempt": true,
+          "legal_basis": "《江西省细则》三.(一).1"
+        },
+        {
+          "id": "age_16_18",
+          "name": "已满16周岁不满18周岁",
+          "adjustment_min": -0.50,
+          "adjustment_max": -0.10,
+          "recommended": -0.30,
+          "can_exempt": true,
+          "legal_basis": "《江西省细则》三.(一).2"
+        }
+      ],
+      "legal_basis": "《刑法》第17条：已满十六周岁的人犯罪，应当负刑事责任。已满十四周岁不满十六周岁的人，犯故意杀人、故意伤害致人重伤或者死亡、强奸、抢劫、贩卖毒品、放火、爆炸、投毒罪的，应当负刑事责任",
+      "notes": "符合条件可以依照刑法第37条规定免除处罚"
+    },
+
+    {
+      "id": "elderly",
+      "name": "年满75周岁老年人犯罪",
+      "type": "主体情节",
+      "category": "主体特殊",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "age_75_intentional",
+          "name": "75周岁以上（故意犯罪）",
+          "adjustment_min": -0.40,
+          "adjustment_max": 0,
+          "recommended": -0.20,
+          "legal_basis": "《江西省细则》三.(二).1"
+        },
+        {
+          "id": "age_75_negligent",
+          "name": "75周岁以上（过失犯罪）",
+          "adjustment_min": -0.50,
+          "adjustment_max": -0.20,
+          "recommended": -0.35,
+          "legal_basis": "《江西省细则》三.(二).1"
+        },
+        {
+          "id": "age_65_75",
+          "name": "65周岁以上不满75周岁",
+          "adjustment_min": -0.10,
+          "adjustment_max": 0,
+          "recommended": -0.08,
+          "legal_basis": "《江西省细则》三.(二).2"
+        }
+      ],
+      "legal_basis": "《刑法》第17条：已满七十五周岁的人故意犯罪的，可以从轻或者减轻处罚；过失犯罪的，应当从轻或者减轻处罚"
+    },
+
+    {
+      "id": "mental_disorder",
+      "name": "尚未完全丧失辨认或控制能力的精神病人",
+      "type": "主体情节",
+      "category": "主体特殊",
+      "adjustment_min": -0.40,
+      "adjustment_max": 0,
+      "recommended": -0.20,
+      "legal_basis": "《江西省细则》三.(三)",
+      "notes": "根据精神障碍对辨认、控制能力的影响确定从宽幅度"
+    },
+
+    {
+      "id": "deaf_blind",
+      "name": "又聋又哑的人或者盲人",
+      "type": "主体情节",
+      "category": "主体特殊",
+      "adjustment_min": -0.50,
+      "adjustment_max": 0,
+      "recommended": -0.30,
+      "can_exempt": true,
+      "legal_basis": "《江西省细则》三.(四)",
+      "notes": "情节较轻的，可以减少50%以上或者依法免除处罚"
+    },
+
+    {
+      "id": "preparatory_crime",
+      "name": "预备犯",
+      "type": "犯罪形态",
+      "category": "犯罪形态",
+      "adjustment_min": -0.50,
+      "adjustment_max": 0,
+      "recommended": -0.30,
+      "can_exempt": true,
+      "legal_basis": "《江西省细则》三.(六).1",
+      "notes": "犯罪较轻的，可以减少50%以上或者依法免除处罚"
+    },
+
+    {
+      "id": "attempted_crime",
+      "name": "未遂犯",
+      "type": "犯罪形态",
+      "category": "犯罪形态",
+      "adjustment_min": -0.50,
+      "adjustment_max": 0,
+      "recommended": -0.30,
+      "legal_basis": "《江西省细则》三.(六).2",
+      "notes": "根据犯罪实行程度、造成损害大小、未得逞原因确定"
+    },
+
+    {
+      "id": "discontinued_crime",
+      "name": "中止犯",
+      "type": "犯罪形态",
+      "category": "犯罪形态",
+      "has_subtypes": true,
+      "subtypes": [
+        {
+          "id": "discontinue_with_damage",
+          "name": "造成损害后果",
+          "adjustment_min": -0.40,
+          "adjustment_max": -0.30,
+          "recommended": -0.35,
+          "legal_basis": "《江西省细则》三.(六).3.(1)"
+        },
+        {
+          "id": "discontinue_minor_damage",
+          "name": "造成损害后果较轻",
+          "adjustment_min": -0.60,
+          "adjustment_max": -0.40,
+          "recommended": -0.50,
+          "legal_basis": "《江西省细则》三.(六).3.(2)"
+        },
+        {
+          "id": "discontinue_no_damage",
+          "name": "没有造成损害",
+          "adjustment_min": 0,
+          "adjustment_max": 0,
+          "recommended": 0,
+          "must_exempt": true,
+          "legal_basis": "《江西省细则》三.(六).3.(3)"
+        }
+      ],
+      "legal_basis": "《刑法》第24条：对于中止犯，没有造成损害的，应当免除处罚；造成损害的，应当减轻处罚"
+    },
+
+    {
+      "id": "accomplice",
+      "name": "从犯",
+      "type": "共同犯罪",
+      "category": "共同犯罪",
+      "adjustment_min": -0.50,
+      "adjustment_max": -0.20,
+      "recommended": -0.35,
+      "can_exempt": true,
+      "legal_basis": "《江西省细则》三.(七).1",
+      "notes": "犯罪较轻的，可以减少50%以上或者依法免除处罚"
+    },
+
+    {
+      "id": "coerced_accomplice",
+      "name": "胁从犯",
+      "type": "共同犯罪",
+      "category": "共同犯罪",
+      "adjustment_min": -0.60,
+      "adjustment_max": -0.40,
+      "recommended": -0.50,
+      "can_exempt": true,
+      "legal_basis": "《江西省细则》三.(七).2",
+      "notes": "犯罪较轻的，可以减少60%以上或者依法免除处罚"
+    },
+
+    {
+      "id": "instigator_minor",
+      "name": "教唆未成年人",
+      "type": "共同犯罪",
+      "category": "共同犯罪",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》三.(七).3.(4)",
+      "notes": "教唆不满十八周岁的人犯罪的，增加基准刑的10%-30%"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "recidivist",
+      "name": "累犯",
+      "type": "主体情节",
+      "category": "从重处罚",
+      "adjustment_min": 0.10,
+      "adjustment_max": 0.40,
+      "recommended": 0.20,
+      "min_increase_months": 3,
+      "legal_basis": "《刑法》第65条，《江西省细则》三.(十八)",
+      "probation_impact": "不适用缓刑",
+      "notes": "综合考虑前后罪性质、时间间隔、罪行轻重等情况"
+    },
+
+    {
+      "id": "criminal_record",
+      "name": "前科",
+      "type": "主体情节",
+      "category": "从重处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.10,
+      "recommended": 0.08,
+      "legal_basis": "《江西省细则》三.(十九)",
+      "notes": "前科为过失犯罪和未成年人犯罪除外；已适用累犯的不再适用"
+    },
+
+    {
+      "id": "vulnerable_victims",
+      "name": "犯罪对象为弱势人员",
+      "type": "对象情节",
+      "category": "从重处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》三.(二十)",
+      "description": "未成年人、老年人、残疾人、孕妇等"
+    },
+
+    {
+      "id": "disaster_period",
+      "name": "重大灾害期间故意犯罪",
+      "type": "时机情节",
+      "category": "从重处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》三.(二十一)",
+      "description": "重大自然灾害、突发传染病疫情等期间"
+    }
+  ],
+
+  "exclusive_groups": [
+    {
+      "group_id": "confession_group",
+      "description": "坦白类情节不重复评价",
+      "factors": ["surrender", "confession", "plea_guilty", "court_confession"]
+    },
+    {
+      "group_id": "compensation_group",
+      "description": "赔偿类情节不重复评价",
+      "factors": ["return_stolen", "compensation"]
+    }
+  ]
+}

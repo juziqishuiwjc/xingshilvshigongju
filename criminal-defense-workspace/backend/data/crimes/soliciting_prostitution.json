@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "crime_id": "soliciting_prostitution",
+    "crime_name": "引诱、容留、介绍卖淫罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十四）",
+    "description": "引诱、容留、介绍他人卖淫"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第359条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十四）引诱、容留、介绍卖淫罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "引诱、容留、介绍他人卖淫，情节一般",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 5000,
+      "fine_max": 50000,
+      "fine_description": "并处5000元以上5万元以下罚金"
+    },
+    {
+      "level": "情节严重",
+      "level_code": "serious",
+      "description": "引诱、容留、介绍他人卖淫，情节严重",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 60,
+      "sentence_max": 84,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 10000,
+      "fine_max": 100000,
+      "fine_description": "并处1万元以上10万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "prostitute_count",
+      "name": "卖淫人数",
+      "type": "犯罪对象",
+      "description": "每增加1人",
+      "sentencing_impact": "增加1-3个月刑期",
+      "legal_basis": "《江西省细则》（二十四）1.(2)"
+    },
+    {
+      "id": "incident_count",
+      "name": "引诱、容留、介绍卖淫次数",
+      "type": "犯罪次数",
+      "description": "每增加1次",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二十四）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "underage_prostitute",
+      "name": "引诱、容留、介绍未成年人卖淫",
+      "type": "犯罪对象",
+      "description": "引诱、容留、介绍不满18周岁的未成年人卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第359条第2款",
+      "notes": "从重处罚"
+    },
+    {
+      "id": "pregnant_disabled",
+      "name": "引诱、容留、介绍孕妇、严重疾病患者、残疾人卖淫",
+      "type": "犯罪对象",
+      "description": "引诱、容留、介绍孕妇、严重疾病患者、残疾人等特殊人群卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十四）3.(1)"
+    },
+    {
+      "id": "for_profit",
+      "name": "以牟利为目的",
+      "type": "犯罪目的",
+      "description": "以牟利为目的引诱、容留、介绍他人卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十四）3.(1)"
+    },
+    {
+      "id": "public_place",
+      "name": "在公共场所引诱、容留、介绍卖淫",
+      "type": "犯罪地点",
+      "description": "在公共场所引诱、容留、介绍他人卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十四）3.(1)"
+    },
+    {
+      "id": "multiple_incidents",
+      "name": "多次引诱、容留、介绍他人卖淫",
+      "type": "犯罪次数",
+      "description": "多次引诱、容留、介绍他人卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十四）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    },
+    {
+      "id": "forced_participation",
+      "name": "被胁迫参加犯罪",
+      "type": "从轻情节",
+      "description": "被胁迫参与引诱、容留、介绍卖淫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第28条"
+    },
+    {
+      "id": "family_relationship",
+      "name": "引诱、容留、介绍近亲属卖淫",
+      "type": "从轻情节",
+      "description": "引诱、容留、介绍近亲属卖淫，且认罪悔罪态度好",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十四）4.(1)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "引诱、容留、介绍卖淫人数较少（1-2人），且认罪悔罪态度好的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "被胁迫参与犯罪，且认罪悔罪态度好的"
+    ],
+    "generally_not_apply": [
+      "引诱、容留、介绍未成年人卖淫的",
+      "引诱、容留、介绍孕妇、严重疾病患者、残疾人等特殊人群卖淫的",
+      "以牟利为目的的",
+      "在公共场所引诱、容留、介绍卖淫的",
+      "多次引诱、容留、介绍他人卖淫的"
+    ],
+    "never_apply": [
+      "累犯",
+      "情节严重的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "引诱、容留、介绍卖淫罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 24,
+          "fine_min": 5000,
+          "fine_max": 50000,
+          "description": "判处二年以下有期徒刑的，并处5000元以上5万元以下罚金"
+        },
+        {
+          "sentence_range_min": 60,
+          "sentence_range_max": 84,
+          "fine_min": 10000,
+          "fine_max": 100000,
+          "description": "判处五年以上有期徒刑的，并处1万元以上10万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "'情节严重'包括：（1）引诱、容留、介绍5人以上卖淫的；（2）引诱、容留、介绍10人次以上卖淫的；（3）非法获利5万元以上的；（4）其他情节严重的情形",
+    "引诱、容留、介绍未成年人卖淫的，从重处罚",
+    "旅馆业、饮食服务业、文化娱乐业、出租汽车业等单位的人员，利用本单位的条件，组织、强迫、引诱、容留、介绍他人卖淫的，依照组织卖淫罪、强迫卖淫罪、引诱、容留、介绍卖淫罪定罪处罚"
+  ]
+}

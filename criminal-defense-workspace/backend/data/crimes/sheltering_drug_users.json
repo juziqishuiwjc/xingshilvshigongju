@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "crime_id": "sheltering_drug_users",
+    "crime_name": "容留他人吸毒罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十二）",
+    "description": "容留他人吸食、注射毒品"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第354条",
+    "《最高人民法院关于审理毒品犯罪案件适用法律若干问题的解释》（2016年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十二）容留他人吸毒罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "容留他人吸毒，情节一般",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 2000,
+      "fine_max": 10000,
+      "fine_description": "并处2000元以上1万元以下罚金"
+    },
+    {
+      "level": "情节严重",
+      "level_code": "serious",
+      "description": "容留他人吸毒，情节严重",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 24,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 5000,
+      "fine_max": 20000,
+      "fine_description": "并处5000元以上2万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "person_count",
+      "name": "容留人数",
+      "type": "犯罪情节",
+      "description": "每增加一人",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二十二）1.(2)"
+    },
+    {
+      "id": "incident_count",
+      "name": "容留次数",
+      "type": "犯罪次数",
+      "description": "每增加一次",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二十二）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "shelter_minor",
+      "name": "容留未成年人吸毒",
+      "type": "犯罪对象",
+      "description": "容留未成年人吸食、注射毒品",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十二）3.(1)"
+    },
+    {
+      "id": "multiple_shelter",
+      "name": "多次容留他人吸毒",
+      "type": "犯罪次数",
+      "description": "多次容留他人吸食、注射毒品",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十二）3.(1)"
+    },
+    {
+      "id": "for_profit",
+      "name": "以牟利为目的",
+      "type": "犯罪目的",
+      "description": "以牟利为目的容留他人吸毒",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十二）3.(1)"
+    },
+    {
+      "id": "serious_consequences",
+      "name": "造成严重后果",
+      "type": "犯罪后果",
+      "description": "造成他人吸食、注射毒品后自杀、自残、精神失常等严重后果",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十二）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "minor_role",
+      "name": "从犯",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中起次要或者辅助作用",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    },
+    {
+      "id": "drug_addict_shelter",
+      "name": "吸毒人员容留他人吸毒",
+      "type": "犯罪主体",
+      "description": "吸毒人员容留他人吸毒，且认罪悔罪态度好",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十二）4.(1)"
+    },
+    {
+      "id": "minor_offense",
+      "name": "犯罪情节较轻",
+      "type": "从轻情节",
+      "description": "容留人数较少、次数较少，且认罪悔罪态度好",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十二）4.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "容留人数较少、次数较少，且认罪悔罪态度好的",
+      "吸毒人员容留他人吸毒，且认罪悔罪态度好的",
+      "从犯，且犯罪情节较轻的"
+    ],
+    "generally_not_apply": [
+      "容留未成年人吸毒的",
+      "多次容留他人吸毒的",
+      "以牟利为目的容留他人吸毒的",
+      "造成他人吸食、注射毒品后自杀、自残、精神失常等严重后果的"
+    ],
+    "never_apply": [
+      "累犯",
+      "毒品再犯"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "容留他人吸毒罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 24,
+          "fine_min": 2000,
+          "fine_max": 10000,
+          "description": "判处二年以下有期徒刑的，并处2000元以上1万元以下罚金"
+        },
+        {
+          "sentence_range_min": 24,
+          "sentence_range_max": 36,
+          "fine_min": 5000,
+          "fine_max": 20000,
+          "description": "判处三年有期徒刑的，并处5000元以上2万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "容留他人吸毒罪立案标准：（1）一次容留3人以上吸食、注射毒品；（2）二年内容留他人吸食、注射毒品3次以上；（3）二年内曾因容留他人吸食、注射毒品受过行政处罚，又容留他人吸食、注射毒品；（4）容留未成年人吸食、注射毒品；（5）以牟利为目的容留他人吸食、注射毒品；（6）容留他人吸食、注射毒品造成严重后果",
+    "容留他人吸毒罪不要求以牟利为目的",
+    "提供场所供他人吸食、注射毒品，无论是否收取费用，均可构成本罪"
+  ]
+}

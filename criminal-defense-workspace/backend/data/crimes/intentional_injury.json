@@ -1,0 +1,240 @@
+{
+  "meta": {
+    "crime_id": "intentional_injury",
+    "crime_name": "故意伤害罪",
+    "category": "侵犯人身权利罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（七）",
+    "description": "故意伤害他人身体的行为"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第234条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（七）故意伤害罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "轻伤",
+      "level_code": "minor_injury",
+      "description": "致一人轻伤",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "可以单处罚金"
+    },
+    {
+      "level": "重伤",
+      "level_code": "serious_injury",
+      "description": "致一人重伤",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "可以单处罚金"
+    },
+    {
+      "level": "重伤（六级以上残疾）",
+      "level_code": "serious_injury_disability",
+      "description": "致一人重伤，造成被害人六级以上残疾",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 60,
+      "sentence_max": 0,
+      "sentence_unit": "月",
+      "base_sentence_method": "max",
+      "fine_description": "以5年有期徒刑为量刑起点"
+    },
+    {
+      "level": "以特别残忍手段致严重残疾",
+      "level_code": "special_cruel_disability",
+      "description": "以特别残忍手段致一人重伤，造成六级严重残疾",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 156,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "10年以上13年以下有期徒刑",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "minor_injury_count",
+      "name": "每增加轻微伤一人",
+      "type": "犯罪后果",
+      "description": "每增加一名轻微伤被害人",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（七）1.(2)"
+    },
+    {
+      "id": "minor_injury_level",
+      "name": "每增加轻伤一人",
+      "type": "犯罪后果",
+      "description": "每增加一名轻伤被害人",
+      "sentencing_impact": "增加3-6个月刑期",
+      "legal_basis": "《江西省细则》（七）1.(2)"
+    },
+    {
+      "id": "disability_level",
+      "name": "伤残等级",
+      "type": "犯罪后果",
+      "description": "造成被害人残疾",
+      "sentencing_impact": "六级至三级：每级+6-12个月；超过三级：每级+24-36个月",
+      "legal_basis": "《江西省细则》（七）2.(2), 3.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "hire_assault",
+      "name": "雇佣、纠集他人实施伤害行为",
+      "type": "犯罪手段",
+      "description": "雇佣、纠集他人实施伤害行为",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（七）4.(1)"
+    },
+    {
+      "id": "weapon_assault",
+      "name": "使用枪支、管制刀具或者其他凶器",
+      "type": "犯罪手段",
+      "description": "使用枪支、管制刀具或者其他凶器实施伤害行为",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（七）4.(1)"
+    },
+    {
+      "id": "medical_assault",
+      "name": "在医疗机构内伤害医务人员",
+      "type": "犯罪地点",
+      "description": "在医疗机构内伤害医务人员或在校园内伤害学生",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（七）4.(1)"
+    },
+    {
+      "id": "illegal_activity_assault",
+      "name": "因实施其他违法活动而故意伤害他人",
+      "type": "犯罪动机",
+      "description": "因实施其他违法活动而故意伤害他人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（七）4.(2)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "civil_dispute_victim_fault",
+      "name": "因邻里、家庭等民间矛盾引发，被害人有过错",
+      "type": "从轻情节",
+      "description": "因邻里纠纷、婚姻家庭等民间矛盾引发，且被害人有过错或对矛盾激化负有责任",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（七）5.(1)"
+    },
+    {
+      "id": "rescue_victim_confess",
+      "name": "积极救助伤者，并如实供述",
+      "type": "从轻情节",
+      "description": "积极救助伤者，并能够如实供述",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（七）5.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "因婚姻、家庭、情感矛盾引发，被告人认罪悔罪、积极赔偿的",
+      "当事人双方刑事和解的",
+      "避险过当或防卫过当，应负刑事责任的",
+      "被害人有过错或对矛盾激化负有主要责任的",
+      "被告人在校学生，且系初犯、偶犯的",
+      "共同犯罪中因减轻处罚在三年以下有期徒刑量刑且作用较小的从犯",
+      "致人重伤，因其他从轻处罚情节符合缓刑适用条件的，又取得被害人谅解的"
+    ],
+    "generally_not_apply": [
+      "对未成年人、老年人、残疾人、孕妇等弱势人员实施故意伤害行为的",
+      "属于黑恶势力犯罪的",
+      "曾因实施故意伤害行为受过刑事处罚或者一年内受过行政拘留的",
+      "造成其他严重后果或在本地区造成重大不良社会影响的"
+    ],
+    "never_apply": []
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "description": "可以单处罚金"
+    },
+    "combined_fine": {
+      "description": "故意伤害罪一般不并处罚金，特殊情况除外"
+    }
+  },
+
+  "sentence_calculation": {
+    "minor_injury": {
+      "base_months": 6,
+      "description": "致一人轻伤，可在6个月至2年幅度内确定量刑起点",
+      "increments": [
+        {
+          "type": "minor_injury",
+          "increment_months": [1, 2],
+          "description": "每增加轻微伤一人，增加1至2个月刑期"
+        },
+        {
+          "type": "major_injury",
+          "increment_months": [3, 6],
+          "description": "每增加轻伤一人，增加3至6个月刑期"
+        }
+      ]
+    },
+    "serious_injury": {
+      "base_months": 48,
+      "description": "致一人重伤，可在3年至5年幅度内确定量刑起点",
+      "increments": [
+        {
+          "type": "minor_injury",
+          "increment_months": [1, 2],
+          "description": "每增加轻微伤一人，增加1至2个月刑期"
+        },
+        {
+          "type": "major_injury",
+          "increment_months": [3, 6],
+          "description": "每增加轻伤一人，增加3至6个月刑期"
+        },
+        {
+          "type": "serious_injury",
+          "increment_months": [12, 36],
+          "description": "每增加重伤一人，增加12至36个月刑期（1-3年）"
+        },
+        {
+          "type": "disability_6_to_3",
+          "increment_months": [6, 12],
+          "description": "造成六级至三级残疾，每增加一级残疾，增加6至12个月刑期"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "故意伤害致人轻伤的，伤残程度可以在确定量刑起点时考虑，或者作为调节基准刑的量刑情节",
+    "故意伤害罪一般不并处罚金，除非法律另有规定",
+    "对于同时符合'可以适用缓刑'和'一般不适用缓刑'的情形，应综合判断"
+  ]
+}

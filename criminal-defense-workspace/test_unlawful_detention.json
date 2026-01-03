@@ -1,0 +1,11 @@
+{
+  "crime_id": "unlawful_detention",
+  "case_data": {
+    "detention_level": "basic",
+    "mitigating_factors": [
+      {"id": "legal_debt_collection"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

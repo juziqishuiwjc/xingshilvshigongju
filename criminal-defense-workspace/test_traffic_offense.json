@@ -1,0 +1,14 @@
+{
+  "crime_id": "traffic_offense",
+  "case_data": {
+    "has_escape": false,
+    "death_caused_by_escape": false,
+    "death_count": 1,
+    "serious_injury_count": 2,
+    "mitigating_factors": [
+      {"id": "protect_scene"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

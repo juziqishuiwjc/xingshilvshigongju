@@ -1,0 +1,228 @@
+{
+  "meta": {
+    "crime_id": "robbery",
+    "crime_name": "抢劫罪",
+    "category": "侵犯人身权利罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十）",
+    "description": "以暴力、胁迫或者其他方法抢劫公私财物"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第263条",
+    "《最高人民法院关于审理抢劫案件具体应用法律若干问题的解释》（2016年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十）抢劫罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "抢劫一次",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 72,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 2000,
+      "fine_max": 100000,
+      "fine_description": "并处2000元以上10万元以下罚金"
+    },
+    {
+      "level": "8种加重情形",
+      "level_code": "aggravated",
+      "description": "入户抢劫、在公共交通工具上抢劫、抢劫银行或者其他金融机构、多次抢劫或者数额巨大、抢劫致人重伤、冒充军警人员抢劫、持枪抢劫、抢劫军用物资或者抢险救灾救济物资",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 156,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 10000,
+      "fine_max": 200000,
+      "fine_description": "并处1万元以上20万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "robbery_amount",
+      "name": "抢劫财物数额",
+      "type": "犯罪数额",
+      "description": "抢劫财物数额满1000元或每增加1000元",
+      "sentencing_impact": "增加1个月刑期",
+      "legal_basis": "《江西省细则》（十）1.(3)"
+    },
+    {
+      "id": "robbery_count",
+      "name": "抢劫次数",
+      "type": "犯罪次数",
+      "description": "抢劫每增加一次",
+      "sentencing_impact": "增加12-24个月刑期（1-2年）",
+      "legal_basis": "《江西省细则》（十）1.(3)"
+    },
+    {
+      "id": "victim_injury",
+      "name": "致人伤害",
+      "type": "犯罪后果",
+      "description": "每增加轻微伤、轻伤、重伤一人",
+      "sentencing_impact": "分别增加3-6、6-12、24-36个月刑期",
+      "legal_basis": "《江西省细则》（十）1.(3)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "illegal_activity_robbery",
+      "name": "为实施其他违法活动而实施抢劫",
+      "type": "犯罪目的",
+      "description": "为实施其他违法活动而实施抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "floating_robbery",
+      "name": "流窜作案",
+      "type": "犯罪方式",
+      "description": "流窜作案",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "gang_robbery",
+      "name": "多次结伙抢劫",
+      "type": "共同犯罪",
+      "description": "多次结伙抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "public_robbery",
+      "name": "在公共场所当众实施抢劫",
+      "type": "犯罪地点",
+      "description": "在公共场所当众实施抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "police_impersonation",
+      "name": "军警人员利用自身真实身份实施抢劫",
+      "type": "犯罪主体",
+      "description": "军警人员利用自身的真实身份实施抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "victim_vulnerable",
+      "name": "针对农村留守妇女、儿童、老年人实施抢劫",
+      "type": "犯罪对象",
+      "description": "针对农村留守妇女、儿童、老年人实施抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    },
+    {
+      "id": "carry_weapon",
+      "name": "持械（不含枪支）或使用危险性工具抢劫",
+      "type": "犯罪手段",
+      "description": "持械（不含枪支）或使用危险性工具抢劫",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "financial_need_robbery",
+      "name": "因生活所迫、学习、治病急需而实施抢劫",
+      "type": "从轻情节",
+      "description": "因生活所迫、学习、治病急需初次实施抢劫，抢劫数额不大，且未造成被害人伤害后果或获得被害人谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）5.(1)"
+    },
+    {
+      "id": "minor_accomplice",
+      "name": "共同犯罪中没有参与分赃或者获赃较少且不是主犯",
+      "type": "从轻情节",
+      "description": "共同犯罪中没有参与分赃或者获赃较少且不是主犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）5.(2)"
+    },
+    {
+      "id": "family_robbery",
+      "name": "抢劫家庭成员或者近亲属的财物，获得被害人谅解",
+      "type": "从轻情节",
+      "description": "抢劫家庭成员或者近亲属的财物，获得被害人谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十）5.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "因生活所迫、学习、治病急需初次实施抢劫，抢劫数额不大，且未造成被害人伤害后果或获得被害人谅解的",
+      "共同犯罪中没有参与分赃或者获赃较少且不是主犯的",
+      "抢劫家庭成员或者近亲属的财物，获得被害人谅解的"
+    ],
+    "generally_not_apply": [
+      "入户抢劫的",
+      "在公共交通工具上抢劫的",
+      "多次抢劫的"
+    ],
+    "never_apply": [
+      "持枪抢劫的",
+      "抢劫致使一人重伤、死亡的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "抢劫罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 120,
+          "fine_min": 2000,
+          "fine_max": 100000,
+          "description": "判处3年以上10年以下有期徒刑的"
+        },
+        {
+          "sentence_range_min": 120,
+          "sentence_range_max": 156,
+          "fine_min": 10000,
+          "fine_max": 200000,
+          "description": "判处10年以上有期徒刑的"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "8种加重情形（法定刑10年以上）：(1)入户抢劫；(2)在公共交通工具上抢劫；(3)抢劫银行或其他金融机构；(4)多次抢劫或数额巨大；(5)致人重伤；(6)冒充军警人员；(7)持枪抢劫；(8)抢劫军用物资或救灾物资",
+    "抢劫违禁品的，以抢劫罪定罪，抢劫的违禁品数量作为量刑情节考虑",
+    "多次抢劫、数额达到较大以上的，以抢劫数额确定量刑起点，抢劫次数可以作为调节基准刑的量刑情节"
+  ]
+}

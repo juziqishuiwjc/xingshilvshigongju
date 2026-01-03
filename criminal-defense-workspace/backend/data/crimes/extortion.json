@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "crime_id": "extortion",
+    "crime_name": "敲诈勒索罪",
+    "category": "财产犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十五）",
+    "description": "敲诈勒索公私财物，数额较大或者多次敲诈勒索"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第274条",
+    "《最高人民法院、最高人民检察院关于办理敲诈勒索刑事案件适用法律若干问题的解释》（2013年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十五）敲诈勒索罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "敲诈勒索3000元以上不满5万元，或者2年内3次敲诈勒索",
+      "min_amount": 3000,
+      "max_amount": 50000,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 2000,
+      "fine_max": 60000,
+      "fine_description": "并处2000元以上6万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "敲诈勒索5万元以上不满40万元",
+      "min_amount": 50000,
+      "max_amount": 400000,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 10000,
+      "fine_max": 100000,
+      "fine_description": "并处1万元以上10万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "敲诈勒索40万元以上",
+      "min_amount": 400000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 144,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "multiple_extortion",
+      "name": "2年内3次以上敲诈勒索",
+      "type": "犯罪次数",
+      "description": "2年内3次以上敲诈勒索",
+      "sentencing_impact": "超过3次的次数作为增加刑罚量的事实",
+      "legal_basis": "《江西省细则》（十五）1.(1)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "use_gang_force",
+      "name": "以黑恶势力名义敲诈勒索",
+      "type": "犯罪手段",
+      "description": "以黑恶势力名义敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十五）1.(2)"
+    },
+    {
+      "id": "impersonate_official",
+      "name": "利用或者冒充国家机关工作人员、军人、新闻工作者等特殊身份敲诈勒索",
+      "type": "犯罪手段",
+      "description": "利用或者冒充国家机关工作人员、军人、新闻工作者等特殊身份敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十五）1.(2)"
+    },
+    {
+      "id": "threaten_crime",
+      "name": "以将要实施放火、爆炸等危害公共安全犯罪或者故意杀人、绑架等严重侵犯公民人身权利犯罪相威胁",
+      "type": "犯罪手段",
+      "description": "以将要实施放火、爆炸等危害公共安全犯罪或者故意杀人、绑架等严重侵犯公民人身权利犯罪相威胁敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.25,
+      "legal_basis": "《江西省细则》（十五）1.(2)"
+    },
+    {
+      "id": "use_privacy_leverage",
+      "name": "利用窃取、盗取及其他非法手段获得他人隐私进行敲诈勒索",
+      "type": "犯罪手段",
+      "description": "利用窃听、盗取及其他非法手段获得他人隐私，或者利用他人通过非法手段获得的隐私进行敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十五）4.(5)"
+    },
+    {
+      "id": "for_gambling",
+      "name": "为吸毒、赌博等违法活动而敲诈勒索",
+      "type": "犯罪目的",
+      "description": "为吸毒、赌博等违法活动而敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十五）4.(4)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "victim_fault",
+      "name": "被害人对敲诈勒索的发生存在过错",
+      "type": "从轻情节",
+      "description": "被害人对敲诈勒索的发生存在过错",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十五）5.(1)",
+      "notes": "根据被害人过错程度和案件其他情况，可以减少基准刑的20%以下"
+    },
+    {
+      "id": "financial_need",
+      "name": "因生活所迫、学习、治病急需而敲诈勒索",
+      "type": "从轻情节",
+      "description": "因生活所迫、学习、治病急需而敲诈勒索",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十五）5.(2)"
+    },
+    {
+      "id": "family_extortion",
+      "name": "敲诈勒索近亲属财物，认定为犯罪的",
+      "type": "从轻情节",
+      "description": "敲诈勒索近亲属的财物，认定为犯罪的",
+      "adjustment_min": 0.10,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（十五）5.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "积极退赔全部或者大部分赃款赃物，并取得被害人谅解的",
+      "共同犯罪中没有参与分赃或者获赃较少且不是主犯的",
+      "被害人对敲诈勒索的发生存在过错的",
+      "敲诈勒索近亲属的财物，获得被害人谅解的"
+    ],
+    "generally_not_apply": [
+      "以将要实施放火、爆炸等危害公共安全犯罪或者故意杀人、绑架等严重侵犯公民人身权利犯罪相威胁敲诈勒索的",
+      "以黑恶势力名义敲诈勒索的",
+      "利用或者冒充国家机关工作人员、军人、新闻工作者等特殊身份敲诈勒索的",
+      "对未成年人、残疾人、老年人或者丧失劳动能力人敲诈勒索的",
+      "造成被害人自杀、精神失常或者其他严重后果的",
+      "曾因敲诈勒索受过刑事处罚或者一年内受过行政拘留的"
+    ],
+    "never_apply": [
+      "累犯"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "multiplier_min": 1.0,
+      "multiplier_max": 2.0,
+      "min_amount": 2000,
+      "description": "单处罚金，一般应在敲诈勒索数额一倍以上二倍以下判处，最低不得少于二千元"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 2000,
+          "fine_max": 60000,
+          "description": "判处三年以下有期徒刑、拘役或者管制的，一般并处二千元以上六万元以下罚金"
+        },
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 120,
+          "fine_min": 10000,
+          "fine_max": 100000,
+          "description": "判处三年以上十年以下有期徒刑的，一般并处一万元以上十万元以下罚金"
+        },
+        {
+          "sentence_range_min": 120,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处十年以上有期徒刑的，一般并处五万元以上五十万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "多次敲诈勒索，数额达到较大以上的，以敲诈勒索数额确定量刑起点，敲诈勒索次数可以作为调节基准刑的量刑情节",
+    "数额未达到较大的，以敲诈勒索次数确定量刑起点，超过三次的次数作为增加刑罚量的事实"
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "crime_id": "traffic_offense",
+    "crime_name": "交通肇事罪",
+    "category": "交通犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（一）",
+    "description": "违反交通运输管理法规，因而发生重大事故，致人重伤、死亡或者使公私财产遭受重大损失"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第133条",
+    "《最高人民法院关于审理交通肇事刑事案件具体应用法律若干问题的解释》（2000年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（一）交通肇事罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "致一人死亡或重伤三人，负事故全部或主要责任",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "upper_third",
+      "fine_description": "可以单处罚金"
+    },
+    {
+      "level": "逃逸",
+      "level_code": "hit_and_run",
+      "description": "交通运输肇事后逃逸",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "3年以上5年以下有期徒刑"
+    },
+    {
+      "level": "因逃逸致人死亡",
+      "level_code": "death_caused_by_escape",
+      "description": "因逃逸致一人死亡",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 84,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "7年以上10年以下有期徒刑"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "death_count",
+      "name": "死亡人数",
+      "type": "犯罪后果",
+      "description": "每增加死亡一人",
+      "sentencing_impact": "增加12-18个月刑期（1-1.5年）",
+      "legal_basis": "《江西省细则》（一）2.(1)"
+    },
+    {
+      "id": "serious_injury_count",
+      "name": "重伤人数",
+      "type": "犯罪后果",
+      "description": "每增加重伤一人",
+      "sentencing_impact": "增加6-12个月刑期",
+      "legal_basis": "《江西省细则》（一）2.(1)"
+    },
+    {
+      "id": "property_loss",
+      "name": "财产损失",
+      "type": "犯罪后果",
+      "description": "无能力赔偿数额每满10万元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（一）1.(1)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "drunk_driving",
+      "name": "酒后、吸食毒品后驾驶机动车",
+      "type": "违法行为",
+      "description": "酒后、吸食毒品后驾驶机动车或者在道路上驾驶机动车追逐竞驶",
+      "adjustment_min": 0,
+      "adjustment_max": 0.10,
+      "recommended": 0.08,
+      "legal_basis": "《江西省细则》（一）5.(1)",
+      "notes": "已确定为犯罪构成事实的除外"
+    },
+    {
+      "id": "no_license",
+      "name": "无驾驶资格驾驶机动车辆",
+      "type": "违法行为",
+      "description": "无驾驶资格驾驶机动车辆",
+      "adjustment_min": 0,
+      "adjustment_max": 0.10,
+      "recommended": 0.08,
+      "legal_basis": "《江西省细则》（一）5.(1)"
+    },
+    {
+      "id": "overload",
+      "name": "严重超载驾驶",
+      "type": "违法行为",
+      "description": "严重超载驾驶（校车、旅客运输、危险化学品运输）",
+      "adjustment_min": 0,
+      "adjustment_max": 0.10,
+      "recommended": 0.08,
+      "legal_basis": "《江西省细则》（一）5.(1)"
+    },
+    {
+      "id": "hit_and_run",
+      "name": "为逃避法律追究而逃离事故现场",
+      "type": "事后行为",
+      "description": "为逃避法律追究而逃离事故现场",
+      "adjustment_min": 0,
+      "adjustment_max": 0.10,
+      "recommended": 0.08,
+      "legal_basis": "《江西省细则》（一）5.(1)",
+      "probation_impact": "一般不适用缓刑"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "protect_scene",
+      "name": "交通肇事后未破坏现场、积极救助伤者",
+      "type": "从轻情节",
+      "description": "交通肇事后未破坏现场、积极救助伤者",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（一）6.(1)",
+      "notes": "与自首情节不重复评价"
+    },
+    {
+      "id": "victim_is_relative",
+      "name": "伤者或亡者均为被告人亲属",
+      "type": "从轻情节",
+      "description": "伤者或亡者中包括被告人亲属",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（一）6.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "积极赔偿全部或大部分损失，取得被害人或其亲属谅解的",
+      "肇事车辆购买了交强险和第三者责任险，赔偿问题能得到解决的",
+      "被告人在事故中负次要责任，且认罪悔罪态度好的"
+    ],
+    "generally_not_apply": [
+      "具有下列情形两种以上的（已确定为犯罪构成事实的除外）",
+      "酒后驾驶机动车辆的",
+      "吸食毒品后驾驶机动车辆的",
+      "在道路上驾驶机动车追逐竞驶的",
+      "无驾驶资格驾驶机动车辆的",
+      "使用伪造、变造的机动车牌证的",
+      "明知是安全装置不全或者安全机件失灵的机动车辆而驾驶的",
+      "从事校车业务或者旅客运输，严重超速或者超载驾驶的",
+      "一年内因驾驶机动车辆违反交通运输管理法规受过行政拘留以上，三年有期徒刑以下刑事处罚的",
+      "为逃避法律追究而逃离事故现场或为减轻责任，伪造、变动事故现场的"
+    ],
+    "never_apply": [
+      "交通肇事后逃逸，被抓获归案的",
+      "事故发生后，由他人冒名顶替的",
+      "曾因交通肇事行为受到三年有期徒刑以上刑事处罚的",
+      "其他不适用缓刑的情形"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "description": "可以单处罚金"
+    },
+    "combined_fine": {
+      "description": "一般不并处罚金"
+    }
+  },
+
+  "notes": [
+    "死亡人数、重伤人数及无能力赔偿数额达到不同档次量刑标准的，以达到较高档次的量刑标准确定量刑起点",
+    "达到相同档次量刑标准的，以死亡人数确定量刑起点；没有死亡人数的，以重伤人数确定量刑起点"
+  ]
+}

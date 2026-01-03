@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "crime_id": "unlawful_detention",
+    "crime_name": "非法拘禁罪",
+    "category": "侵犯人身权利罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十二）",
+    "description": "非法拘禁他人或者以其他方法非法剥夺他人人身自由"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第238条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十二）非法拘禁罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "非法拘禁一人一次，持续时间未满24小时",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 12,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "一般不并处罚金"
+    },
+    {
+      "level": "致人重伤",
+      "level_code": "serious_injury",
+      "description": "非法拘禁致人重伤",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "3年以上5年以下有期徒刑"
+    },
+    {
+      "level": "致人死亡",
+      "level_code": "death",
+      "description": "非法拘禁致人死亡",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 156,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "10年以上13年以下有期徒刑"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "duration",
+      "name": "拘禁持续时间",
+      "type": "犯罪情节",
+      "description": "拘禁持续时间每增加8小时",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（十二）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "被害人人数",
+      "type": "犯罪情节",
+      "description": "每增加一人",
+      "sentencing_impact": "增加3-6个月刑期",
+      "legal_basis": "《江西省细则》（十二）1.(2)"
+    },
+    {
+      "id": "detention_count",
+      "name": "拘禁次数",
+      "type": "犯罪次数",
+      "description": "每增加一次",
+      "sentencing_impact": "增加3-6个月刑期",
+      "legal_basis": "《江西省细则》（十二）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "have_assault_insult",
+      "name": "具有殴打、侮辱情节",
+      "type": "犯罪手段",
+      "description": "具有殴打、侮辱情节",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）3.(1)"
+    },
+    {
+      "id": "use_weapon",
+      "name": "使用械具或者捆绑等方法",
+      "type": "犯罪手段",
+      "description": "使用械具或者捆绑等恶劣方法非法拘禁他人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）3.(1)"
+    },
+    {
+      "id": "multiple_assault",
+      "name": "多次非法拘禁",
+      "type": "犯罪次数",
+      "description": "多次非法拘禁他人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）3.(1)"
+    },
+    {
+      "id": "detention_vulnerable",
+      "name": "非法拘禁未成年人、老年人、残疾人、孕妇",
+      "type": "犯罪对象",
+      "description": "非法拘禁未成年人、老年人、残疾人、孕妇",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "legal_debt_collection",
+      "name": "为索取合法债务",
+      "type": "犯罪动机",
+      "description": "为索取合法债务、扣押人质",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《刑法》第238条第3款",
+      "notes": "可以减少基准刑的30%以下"
+    },
+    {
+      "id": "minor_fault",
+      "name": "被害人对引发犯罪存在过错",
+      "type": "从轻情节",
+      "description": "被害人对引发犯罪存在过错",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）4.(1)"
+    },
+    {
+      "id": "family_dispute",
+      "name": "因婚姻、家庭、邻里纠纷等民间矛盾引发",
+      "type": "从轻情节",
+      "description": "因婚姻、家庭、邻里纠纷等民间矛盾引发",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十二）4.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "为索取合法债务、扣押人质，且取得被害人谅解的",
+      "因婚姻、家庭、邻里纠纷等民间矛盾引发，取得被害人谅解的",
+      "被害人对引发犯罪存在过错的",
+      "犯罪情节较轻，且认罪悔罪态度好的"
+    ],
+    "generally_not_apply": [
+      "具有殴打、侮辱情节的",
+      "使用械具或者捆绑等恶劣方法的",
+      "多次非法拘禁他人的",
+      "非法拘禁未成年人、老年人、残疾人、孕妇的",
+      "致人重伤、死亡的"
+    ],
+    "never_apply": []
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "非法拘禁罪一般不单处罚金"
+    },
+    "combined_fine": {
+      "description": "非法拘禁罪一般不并处罚金，特殊情况除外"
+    }
+  },
+
+  "notes": [
+    "非法拘禁持续时间以24小时为基本标准，每增加8小时可以增加刑期",
+    "为索取合法债务扣押人质的，依照非法拘禁罪定罪处罚",
+    "国家机关工作人员利用职权犯非法拘禁罪的，从重处罚"
+  ]
+}

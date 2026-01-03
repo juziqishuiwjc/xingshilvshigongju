@@ -1,0 +1,11 @@
+{
+  "crime_id": "extortion",
+  "case_data": {
+    "crime_amount": 10000,
+    "mitigating_factors": [
+      {"id": "surrender", "subtype": "surrender_after_detected"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

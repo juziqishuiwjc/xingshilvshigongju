@@ -1,0 +1,11 @@
+{
+  "crime_id": "dangerous_driving",
+  "case_data": {
+    "alcohol_content": 120,
+    "mitigating_factors": [
+      {"id": "low_alcohol"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

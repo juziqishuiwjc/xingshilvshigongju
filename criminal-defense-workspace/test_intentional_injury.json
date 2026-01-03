@@ -1,0 +1,12 @@
+{
+  "crime_id": "intentional_injury",
+  "case_data": {
+    "injury_level": "minor_injury",
+    "disability_level": null,
+    "mitigating_factors": [
+      {"id": "surrender", "subtype": "surrender_after_detected"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

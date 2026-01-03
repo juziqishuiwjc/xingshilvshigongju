@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "crime_id": "illegal_drug_possession",
+    "crime_name": "非法持有毒品罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十三）",
+    "description": "非法持有毒品，数量较大的"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第348条",
+    "《最高人民法院关于审理毒品犯罪案件适用法律若干问题的解释》（2016年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二十三）非法持有毒品罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数量较大",
+      "level_code": "large",
+      "description": "非法持有海洛因或甲基苯丙胺10克以上不满50克",
+      "min_amount": 10,
+      "max_amount": 50,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 2000,
+      "fine_max": 20000,
+      "fine_description": "并处2000元以上2万元以下罚金"
+    },
+    {
+      "level": "数量大",
+      "level_code": "huge",
+      "description": "非法持有海洛因或甲基苯丙胺50克以上",
+      "min_amount": 50,
+      "max_amount": null,
+      "sentence_min": 84,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 10000,
+      "fine_max": 100000,
+      "fine_description": "并处1万元以上10万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "drug_quantity",
+      "name": "毒品数量",
+      "type": "犯罪数额",
+      "description": "每增加1克海洛因或甲基苯丙胺",
+      "sentencing_impact": "增加1-3个月刑期",
+      "legal_basis": "《江西省细则》（二十三）1.(2)"
+    },
+    {
+      "id": "drug_types",
+      "name": "毒品种类",
+      "type": "犯罪对象",
+      "description": "不同毒品的数量折算标准详见司法解释",
+      "sentencing_impact": "按海洛因折算",
+      "legal_basis": "《毒品犯罪解释》附件"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "drug_recidivism",
+      "name": "毒品再犯",
+      "type": "前科劣迹",
+      "description": "曾因走私、贩卖、运输、制造、非法持有毒品罪被判过刑，又犯本罪",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《刑法》第356条",
+      "probation_impact": "不适用缓刑"
+    },
+    {
+      "id": "organize_minor",
+      "name": "组织、利用未成年人、孕妇、哺乳期妇女、患有严重疾病人员、又聋又哑的人、盲人走私、贩卖、运输、制造毒品",
+      "type": "犯罪手段",
+      "description": "组织、利用特殊人员实施毒品犯罪",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《毒品犯罪解释》第5条"
+    },
+    {
+      "id": "multiple_drug_types",
+      "name": "持有多种毒品",
+      "type": "犯罪对象",
+      "description": "非法持有两种以上毒品",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十三）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "minor_participant",
+      "name": "从犯",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中起次要或者辅助作用",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    },
+    {
+      "id": "forced_crime",
+      "name": "被胁迫参加犯罪",
+      "type": "从轻情节",
+      "description": "被胁迫非法持有毒品",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第28条"
+    },
+    {
+      "id": "drug_addict",
+      "name": "吸毒人员非法持有毒品",
+      "type": "犯罪动机",
+      "description": "吸毒人员非法持有毒品供自己吸食，且认罪悔罪态度好",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二十三）4.(1)"
+    },
+    {
+      "id": "surrender_drugs",
+      "name": "主动上交毒品",
+      "type": "从轻情节",
+      "description": "在被查获前主动向公安机关上交毒品",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二十三）4.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "毒品数量较小（海洛因或甲基苯丙胺不满20克），且认罪悔罪态度好的",
+      "吸毒人员非法持有毒品供自己吸食，且认罪悔罪态度好的",
+      "从犯，且毒品数量较小的",
+      "被胁迫非法持有毒品的",
+      "主动上交毒品的"
+    ],
+    "generally_not_apply": [
+      "毒品再犯",
+      "组织、利用特殊人员实施毒品犯罪的",
+      "持有多种毒品的",
+      "毒品数量较大（海洛因或甲基苯丙胺20克以上）的"
+    ],
+    "never_apply": [
+      "毒品数量大（海洛因或甲基苯丙胺50克以上）的",
+      "累犯"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "非法持有毒品罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 2000,
+          "fine_max": 20000,
+          "description": "判处三年以下有期徒刑的，并处2000元以上2万元以下罚金"
+        },
+        {
+          "sentence_range_min": 84,
+          "sentence_range_max": 120,
+          "fine_min": 10000,
+          "fine_max": 100000,
+          "description": "判处七年至十年的，并处1万元以上10万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "非法持有毒品达到数量较大标准，且能够认定持有人是为了贩卖、走私、运输毒品的，应当按照贩卖、走私、运输毒品罪定罪处罚",
+    "毒品数量以查证属实的数量计算，不以纯度折算",
+    "吸毒人员在购买、运输、存储毒品过程中被查获，毒品数量较大（海洛因或甲基苯丙胺50克以上），且没有证据证明其是为了实施走私、贩卖、运输毒品犯罪的，一般以非法持有毒品罪定罪处罚"
+  ]
+}

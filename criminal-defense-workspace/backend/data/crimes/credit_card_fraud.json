@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "crime_id": "credit_card_fraud",
+    "crime_name": "信用卡诈骗罪",
+    "category": "经济犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（五）",
+    "description": "使用伪造的信用卡、以虚假的身份证明骗领的信用卡、作废的信用卡或者冒用他人信用卡，或者利用信用卡恶意透支"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第196条",
+    "《最高人民法院、最高人民检察院关于办理妨害信用卡管理刑事案件具体应用法律若干问题的解释》（2009年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（五）信用卡诈骗罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大（伪造/冒用）",
+      "level_code": "large_fake",
+      "description": "使用伪造卡、冒用卡，5000元以上不满5万元",
+      "min_amount": 5000,
+      "max_amount": 50000,
+      "sentence_min": 0,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 20000,
+      "fine_max": 200000,
+      "fine_description": "并处2万元以上20万元以下罚金"
+    },
+    {
+      "level": "数额巨大（伪造/冒用）",
+      "level_code": "huge_fake",
+      "description": "使用伪造卡、冒用卡，5万元以上不满50万元",
+      "min_amount": 50000,
+      "max_amount": 500000,
+      "sentence_min": 60,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大（伪造/冒用）",
+      "level_code": "extra_huge_fake",
+      "description": "使用伪造卡、冒用卡，50万元以上",
+      "min_amount": 500000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    },
+    {
+      "level": "数额较大（恶意透支）",
+      "level_code": "large_overdue",
+      "description": "恶意透支，5万元以上不满50万元",
+      "min_amount": 50000,
+      "max_amount": 500000,
+      "sentence_min": 0,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 20000,
+      "fine_max": 200000,
+      "fine_description": "并处2万元以上20万元以下罚金"
+    },
+    {
+      "level": "数额巨大（恶意透支）",
+      "level_code": "huge_overdue",
+      "description": "恶意透支，50万元以上不满500万元",
+      "min_amount": 500000,
+      "max_amount": 5000000,
+      "sentence_min": 60,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大（恶意透支）",
+      "level_code": "extra_huge_overdue",
+      "description": "恶意透支，500万元以上",
+      "min_amount": 5000000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "fraud_amount",
+      "name": "诈骗数额",
+      "type": "犯罪数额",
+      "description": "每增加5000元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（五）1.(2)"
+    },
+    {
+      "id": "card_count",
+      "name": "信用卡数量",
+      "type": "犯罪对象",
+      "description": "每增加1张信用卡",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（五）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "public_funds",
+      "name": "诈骗救灾、抢险、防汛、优抚、扶贫、移民、救济、医疗款物",
+      "type": "犯罪对象",
+      "description": "信用卡诈骗救灾、扶贫、医疗等特定款物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（五）3.(1)"
+    },
+    {
+      "id": "fraud_elderly",
+      "name": "诈骗老年人、残疾人",
+      "type": "犯罪对象",
+      "description": "信用卡诈骗老年人、残疾人的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（五）3.(1)"
+    },
+    {
+      "id": "multiple_fraud",
+      "name": "多次信用卡诈骗",
+      "type": "犯罪次数",
+      "description": "多次使用信用卡进行诈骗活动",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（五）3.(1)"
+    },
+    {
+      "id": "criminal_record",
+      "name": "曾因信用卡诈骗受过刑事处罚",
+      "type": "前科劣迹",
+      "description": "曾因信用卡诈骗受过刑事处罚或者二年内受过行政处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（五）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "partial_return",
+      "name": "部分退还诈骗款",
+      "type": "从轻情节",
+      "description": "在提起公诉前部分退还诈骗款及利息",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（五）4.(1)"
+    },
+    {
+      "id": "victim_forgiveness",
+      "name": "取得银行谅解",
+      "type": "从轻情节",
+      "description": "取得发卡银行谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（五）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "信用卡诈骗数额较小（伪造/冒用卡不满2万元，恶意透支不满10万元），且在提起公诉前全部退还诈骗款并取得银行谅解的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "取得发卡银行谅解的"
+    ],
+    "generally_not_apply": [
+      "信用卡诈骗数额巨大（伪造/冒用卡5万元以上，恶意透支50万元以上）的",
+      "信用卡诈骗救灾、扶贫、医疗款物的",
+      "信用卡诈骗老年人、残疾人财物的",
+      "多次信用卡诈骗的",
+      "曾因信用卡诈骗受过刑事处罚的"
+    ],
+    "never_apply": [
+      "累犯",
+      "信用卡诈骗数额特别巨大（伪造/冒用卡50万元以上，恶意透支500万元以上）的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "信用卡诈骗罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 60,
+          "fine_min": 20000,
+          "fine_max": 200000,
+          "description": "判处五年以下有期徒刑的，并处2万元以上20万元以下罚金"
+        },
+        {
+          "sentence_range_min": 60,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处五年以上有期徒刑的，并处5万元以上50万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "'恶意透支'是指持卡人以非法占有为目的，超过规定限额或者规定期限透支，并且经发卡银行两次催收后超过3个月仍不归还的",
+    "'冒用他人信用卡'包括：（1）拾得他人信用卡并使用的；（2）骗取他人信用卡并使用的；（3）窃取、收买、骗取或者以其他非法方式获取他人信用卡信息资料，并通过互联网、通讯终端等使用的",
+    "盗窃信用卡并使用的，以盗窃罪定罪处罚"
+  ]
+}

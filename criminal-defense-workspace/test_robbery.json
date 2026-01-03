@@ -1,0 +1,13 @@
+{
+  "crime_id": "robbery",
+  "case_data": {
+    "is_aggravated": false,
+    "robbery_count": 1,
+    "robbery_amount": 5000,
+    "mitigating_factors": [
+      {"id": "surrender", "subtype": "surrender_after_detected"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

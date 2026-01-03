@@ -1,0 +1,320 @@
+{
+  "meta": {
+    "crime_id": "dangerous_driving",
+    "crime_name": "危险驾驶罪",
+    "category": "交通犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二）",
+    "description": "在道路上驾驶机动车，有下列情形之一的：追逐竞驶，情节恶劣；醉酒驾驶机动车；违反危险化学品安全管理规定运输危险化学品，危及公共安全"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第133条之一",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二）危险驾驶罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "构成危险驾驶罪",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 1,
+      "sentence_max": 6,
+      "sentence_unit": "月",
+      "sentence_type": "拘役",
+      "base_sentence_method": "median",
+      "fine_min": 2000,
+      "fine_max": 10000,
+      "fine_description": "并处2000元至1万元罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "drunk_driving",
+      "name": "醉酒驾驶机动车",
+      "type": "入罪条件",
+      "description": "血液酒精含量达到80毫克/100毫升以上",
+      "sentencing_impact": "作为入罪条件",
+      "legal_basis": "《刑法》第133条之一"
+    },
+    {
+      "id": "racing",
+      "name": "追逐竞驶，情节恶劣",
+      "type": "入罪条件",
+      "description": "在道路上驾驶机动车追逐竞驶，情节恶劣",
+      "sentencing_impact": "作为入罪条件",
+      "legal_basis": "《刑法》第133条之一"
+    },
+    {
+      "id": "transport_chemicals",
+      "name": "违反规定运输危险化学品",
+      "type": "入罪条件",
+      "description": "违反危险化学品安全管理规定运输危险化学品，危及公共安全",
+      "sentencing_impact": "作为入罪条件",
+      "legal_basis": "《刑法》第133条之一"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "very_high_alcohol",
+      "name": "酒精含量达到200mg/100ml以上",
+      "type": "从重情节",
+      "description": "血液酒精含量达到200毫克/100毫升以上",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "extremely_high_alcohol",
+      "name": "酒精含量达到250mg/100ml以上",
+      "type": "从重情节",
+      "description": "血液酒精含量达到250毫克/100毫升以上",
+      "adjustment_min": 0.30,
+      "adjustment_max": 0.50,
+      "recommended": 0.40,
+      "legal_basis": "《江西省细则》（二）3.(2)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "organize_racing",
+      "name": "组织追逐竞驶",
+      "type": "从重情节",
+      "description": "组织追逐竞驶",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "drug_use",
+      "name": "吸食、注射毒品后驾驶",
+      "type": "从重情节",
+      "description": "吸食、注射毒品或者服用麻醉药物、精神药品后驾驶",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "severe_overload",
+      "name": "严重超员、超载或者超速驾驶",
+      "type": "从重情节",
+      "description": "有严重超员、超载或者超速驾驶",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "no_license",
+      "name": "无驾驶资格驾驶机动车",
+      "type": "从重情节",
+      "description": "无驾驶资格驾驶机动车",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "fake_plate",
+      "name": "使用伪造或者变造的机动车牌证",
+      "type": "从重情节",
+      "description": "使用伪造或者变造的机动车牌证或其他严重违反道路交通安全法的行为",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "hit_and_run",
+      "name": "造成交通事故后逃逸",
+      "type": "从重情节",
+      "description": "造成交通事故后逃逸，尚不构成其他犯罪",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "resist_inspection",
+      "name": "逃避、抗拒、阻碍公安机关依法检查",
+      "type": "从重情节",
+      "description": "逃避、抗拒、阻碍公安机关依法检查",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "prior_punishment",
+      "name": "曾因危险驾驶行为受过行政处罚或刑事追究",
+      "type": "从重情节",
+      "description": "曾因危险驾驶行为受过刑事处罚或者一年内受过行政处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.25,
+      "legal_basis": "《江西省细则》（二）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "multiple_prior_offenses",
+      "name": "曾二次以上因危险驾驶行为受到刑事追究或行政处罚",
+      "type": "从重情节",
+      "description": "曾二次以上因危险驾驶行为受到刑事追究或者行政处罚",
+      "adjustment_min": 0.30,
+      "adjustment_max": 0.50,
+      "recommended": 0.40,
+      "legal_basis": "《江西省细则》（二）3.(2)",
+      "probation_impact": "一般不适用缓刑"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "low_alcohol",
+      "name": "酒精含量略超过标准",
+      "type": "从轻情节",
+      "description": "血液酒精含量在80-120mg/100ml之间，且无其他从重情节",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "司法实践"
+    },
+    {
+      "id": "short_distance",
+      "name": "驾驶距离很短",
+      "type": "从轻情节",
+      "description": "在道路上驾驶机动车距离很短（挪车）",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "司法实践"
+    },
+    {
+      "id": "low_traffic",
+      "name": "人车流量较少的时间或路段",
+      "type": "从轻情节",
+      "description": "在人车流量较少的时间或路段驾驶",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "司法实践"
+    },
+    {
+      "id": "no_accident",
+      "name": "未造成交通事故或人员伤亡",
+      "type": "从轻情节",
+      "description": "未造成任何交通事故或财产损失",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "司法实践"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "酒精含量较低（80-120mg/100ml）",
+      "驾驶距离很短（挪车）",
+      "未造成交通事故",
+      "认罪悔罪态度好",
+      "初犯、偶犯",
+      "积极缴纳罚金"
+    ],
+    "generally_not_apply": [
+      "酒精含量达到200mg/100ml以上",
+      "组织追逐竞驶",
+      "吸食、注射毒品后驾驶",
+      "严重超员、超载或者超速驾驶",
+      "无驾驶资格驾驶机动车",
+      "使用伪造或者变造的机动车牌证",
+      "造成交通事故后逃逸",
+      "逃避、抗拒、阻碍公安机关依法检查"
+    ],
+    "never_apply": [
+      "酒精含量达到250mg/100ml以上",
+      "曾二次以上因危险驾驶行为受到刑事追究或者行政处罚"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 1,
+          "sentence_range_max": 3,
+          "fine_min": 2000,
+          "fine_max": 10000,
+          "description": "判处拘役3个月以下的，并处2000元至1万元罚金"
+        },
+        {
+          "sentence_range_min": 3,
+          "sentence_range_max": 6,
+          "fine_min": 5000,
+          "fine_max": 20000,
+          "description": "判处拘役3个月以上6个月以下的，并处5000元至2万元罚金"
+        }
+      ],
+      "special_rules": {
+        "school_bus_or_chemicals": {
+          "description": "从事校车业务、旅客运输、危险化学品运输构成本罪的，罚金数额可适当提高",
+          "fine_max": 50000
+        }
+      }
+    }
+  },
+
+  "sentence_calculation": {
+    "alcohol_based": [
+      {
+        "level": "80-120",
+        "base_months": 1,
+        "description": "酒精含量80-120mg/100ml：拘役1-2个月"
+      },
+      {
+        "level": "120-160",
+        "base_months": 2,
+        "description": "酒精含量120-160mg/100ml：拘役2-3个月"
+      },
+      {
+        "level": "160-200",
+        "base_months": 3,
+        "description": "酒精含量160-200mg/100ml：拘役3-4个月"
+      },
+      {
+        "level": "200-250",
+        "base_months": 4,
+        "description": "酒精含量200-250mg/100ml：拘役4-5个月（一般不适用缓刑）"
+      },
+      {
+        "level": "250+",
+        "base_months": 5,
+        "description": "酒精含量250mg/100ml以上：拘役5-6个月（一般不适用缓刑）"
+      }
+    ]
+  },
+
+  "notes": [
+    "危险驾驶罪的宣告刑期可具体到15日，最低不少于1个月",
+    "醉酒驾驶机动车，血液酒精含量达到80毫克/100毫升以上的，构成危险驾驶罪",
+    "从事校车业务、旅客运输、危险化学品运输构成本罪的，罚金数额可适当提高，但不超过5万元",
+    "曾因危险驾驶行为受过刑事处罚或者一年内受过行政处罚的，从重处罚"
+  ]
+}

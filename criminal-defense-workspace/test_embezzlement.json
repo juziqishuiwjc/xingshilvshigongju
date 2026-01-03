@@ -1,0 +1,11 @@
+{
+  "crime_id": "embezzlement",
+  "case_data": {
+    "crime_amount": 500000,
+    "mitigating_factors": [
+      {"id": "minor_participant"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

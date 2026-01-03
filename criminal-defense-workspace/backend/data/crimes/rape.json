@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "crime_id": "rape",
+    "crime_name": "强奸罪",
+    "category": "侵犯人身权利罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（九）",
+    "description": "以暴力、胁迫或者其他手段强奸妇女"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第236条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（九）强奸罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "强奸妇女一人",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 72,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "可以单处罚金"
+    },
+    {
+      "level": "奸淫幼女",
+      "level_code": "underage",
+      "description": "奸淫幼女一人",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 48,
+      "sentence_max": 84,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "从重处罚"
+    },
+    {
+      "level": "情节恶劣",
+      "level_code": "aggravated",
+      "description": "强奸妇女、奸淫幼女情节恶劣（轮奸、公共场所等）",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 156,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "10年以上13年以下有期徒刑",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "victim_count",
+      "name": "被害人数",
+      "type": "犯罪对象",
+      "description": "每增加一人",
+      "sentencing_impact": "增加6-12个月刑期",
+      "legal_basis": "《江西省细则》（九）1.(2)"
+    },
+    {
+      "id": "rape_count",
+      "name": "强奸次数",
+      "type": "犯罪次数",
+      "description": "每增加一次",
+      "sentencing_impact": "增加6-12个月刑期",
+      "legal_basis": "《江西省细则》（九）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "underage_victim",
+      "name": "奸淫幼女",
+      "type": "犯罪对象",
+      "description": "奸淫不满14周岁的幼女",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《刑法》第236条第2款",
+      "notes": "从重处罚"
+    },
+    {
+      "id": "public_place",
+      "name": "在公共场所当众强奸",
+      "type": "犯罪地点",
+      "description": "在公共场所当众强奸妇女",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《刑法》第236条第3款"
+    },
+    {
+      "id": "gang_rape",
+      "name": "二人以上轮奸",
+      "type": "共同犯罪",
+      "description": "二人以上轮奸",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《刑法》第236条第3款"
+    },
+    {
+      "id": "cause_injury",
+      "name": "致使被害人伤害",
+      "type": "犯罪后果",
+      "description": "致使被害人轻伤、重伤、死亡",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（九）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "minor_rape",
+      "name": "已满14周岁不满18周岁的人强奸",
+      "type": "犯罪主体",
+      "description": "犯罪时已满14周岁不满18周岁",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（九）4.(1)"
+    },
+    {
+      "id": "surrender",
+      "name": "自动投案",
+      "type": "从轻情节",
+      "description": "自动投案，如实供述自己的罪行",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（九）4.(2)"
+    },
+    {
+      "id": "compensation",
+      "name": "积极赔偿并取得谅解",
+      "type": "从轻情节",
+      "description": "积极赔偿被害人损失并取得谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（九）4.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "犯罪情节较轻（强奸一人，未造成伤害后果），且认罪悔罪态度好的",
+      "已满14周岁不满18周岁的人犯罪，且认罪悔罪态度好的",
+      "积极赔偿被害人损失并取得谅解的"
+    ],
+    "generally_not_apply": [
+      "奸淫幼女的",
+      "在公共场所当众强奸的",
+      "二人以上轮奸的",
+      "致使被害人伤害的",
+      "多次强奸的"
+    ],
+    "never_apply": [
+      "累犯",
+      "致使被害人重伤、死亡的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "强奸罪一般不单处罚金"
+    },
+    "combined_fine": {
+      "description": "强奸罪一般不并处罚金，特殊情况除外"
+    }
+  },
+
+  "notes": [
+    "'情节恶劣'包括：（1）强奸妇女、奸淫幼女多人的；（2）在公共场所当众强奸妇女的；（3）二人以上轮奸的；（4）致使被害人重伤、死亡或者造成其他严重后果的",
+    "奸淫不满14周岁的幼女的，以强奸论，从重处罚",
+    "强奸罪导致被害人自杀、精神失常的，属于'造成其他严重后果'"
+  ]
+}

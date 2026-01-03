@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "crime_id": "obstructing_public_service",
+    "crime_name": "妨害公务罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十六）",
+    "description": "以暴力、威胁方法阻碍国家机关工作人员依法执行职务"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第277条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十六）妨害公务罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "以暴力、威胁方法阻碍国家机关工作人员依法执行职务",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 1000,
+      "fine_max": 10000,
+      "fine_description": "并处或者单处1000元以上1万元以下罚金"
+    },
+    {
+      "level": "暴力袭击",
+      "level_code": "violent_assault",
+      "description": "暴力袭击正在依法执行职务的人民警察",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 2000,
+      "fine_max": 20000,
+      "fine_description": "并处或者单处2000元以上2万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "victim_count",
+      "name": "被害人数",
+      "type": "犯罪对象",
+      "description": "每增加一人",
+      "sentencing_impact": "增加1-3个月刑期",
+      "legal_basis": "《江西省细则》（十六）1.(2)"
+    },
+    {
+      "id": "assault_frequency",
+      "name": "妨害公务次数",
+      "type": "犯罪次数",
+      "description": "每增加一次",
+      "sentencing_impact": "增加2-4个月刑期",
+      "legal_basis": "《江西省细则》（十六）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "organize_gang",
+      "name": "煽动、组织多人妨害公务",
+      "type": "犯罪手段",
+      "description": "煽动、纠集、组织多人妨害公务",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十六）3.(1)"
+    },
+    {
+      "id": "use_weapon",
+      "name": "持械妨害公务",
+      "type": "犯罪手段",
+      "description": "持械妨害公务",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十六）3.(1)"
+    },
+    {
+      "id": "vehicle_collision",
+      "name": "驾驶机动车冲撞",
+      "type": "犯罪手段",
+      "description": "驾驶机动车、非机动车冲撞执法人员",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十六）3.(1)"
+    },
+    {
+      "id": "cause_injury",
+      "name": "造成执法人员伤害",
+      "type": "犯罪后果",
+      "description": "造成轻伤以上后果",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十六）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    },
+    {
+      "id": "misunderstanding",
+      "name": "对执法人员身份产生错误认识",
+      "type": "从轻情节",
+      "description": "因对执法人员身份产生合理错误认识而妨害公务",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十六）4.(1)"
+    },
+    {
+      "id": "compensation",
+      "name": "积极赔偿并取得谅解",
+      "type": "从轻情节",
+      "description": "积极赔偿执法人员损失并取得谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十六）4.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "犯罪情节较轻，且认罪悔罪态度好的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "积极赔偿执法人员损失并取得谅解的"
+    ],
+    "generally_not_apply": [
+      "煽动、纠集、组织多人妨害公务的",
+      "持械妨害公务的",
+      "驾驶机动车、非机动车冲撞执法人员的",
+      "造成执法人员轻伤以上后果的",
+      "暴力袭击正在依法执行职务的人民警察的"
+    ],
+    "never_apply": [
+      "累犯",
+      "造成执法人员重伤、死亡的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "multiplier_min": 1.0,
+      "multiplier_max": 2.0,
+      "min_amount": 1000,
+      "description": "单处罚金，一般为1000元以上1万元以下"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 24,
+          "fine_min": 1000,
+          "fine_max": 10000,
+          "description": "判处二年以下有期徒刑的，并处或者单处1000元以上1万元以下罚金"
+        },
+        {
+          "sentence_range_min": 24,
+          "sentence_range_max": 36,
+          "fine_min": 2000,
+          "fine_max": 20000,
+          "description": "判处三年有期徒刑的，并处或者单处2000元以上2万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "以暴力、威胁方法阻碍全国人民代表大会和地方各级人民代表大会代表依法执行代表职务的，依照妨害公务罪定罪处罚",
+    "在自然灾害和突发事件中，以暴力、威胁方法阻碍红十字会工作人员依法履行职责的，依照妨害公务罪定罪处罚",
+    "故意阻碍国家安全机关、公安机关依法执行国家安全工作任务，未使用暴力、威胁方法，造成严重后果的，依照妨害公务罪定罪处罚"
+  ]
+}

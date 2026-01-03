@@ -1,0 +1,176 @@
+{
+  "meta": {
+    "crime_id": "embezzlement",
+    "crime_name": "职务侵占罪",
+    "category": "经济犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（六）",
+    "description": "公司、企业或者其他单位的人员，利用职务上的便利，将本单位财物非法占为己有"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第271条",
+    "《最高人民法院、最高人民检察院关于办理贪污贿赂刑事案件适用法律若干问题的解释》（2016年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（六）职务侵占罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "职务侵占6万元以上不满100万元",
+      "min_amount": 60000,
+      "max_amount": 1000000,
+      "sentence_min": 0,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "可以并处没收财产"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "职务侵占100万元以上不满1500万元",
+      "min_amount": 1000000,
+      "max_amount": 15000000,
+      "sentence_min": 60,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "应当并处没收财产"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "职务侵占1500万元以上",
+      "min_amount": 15000000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "应当并处没收财产",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "embezzle_amount",
+      "name": "职务侵占数额",
+      "type": "犯罪数额",
+      "description": "每增加10万元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（六）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "public_funds",
+      "name": "侵占救灾、抢险、防汛、优抚、扶贫、移民、救济、医疗款物",
+      "type": "犯罪对象",
+      "description": "侵占本单位用于救灾、抢险、扶贫、医疗等特定款物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（六）3.(1)"
+    },
+    {
+      "id": "organize_gang",
+      "name": "共同作案",
+      "type": "共同犯罪",
+      "description": "与他人共同职务侵占",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（六）3.(1)"
+    },
+    {
+      "id": "evade_return",
+      "name": "拒不退还侵占的财物",
+      "type": "事后态度",
+      "description": "拒不退还侵占的本单位财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（六）3.(1)"
+    },
+    {
+      "id": "criminal_record",
+      "name": "曾因职务侵占受过刑事处罚",
+      "type": "前科劣迹",
+      "description": "曾因职务侵占、挪用资金等职务犯罪受过刑事处罚",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（六）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "partial_return",
+      "name": "部分退还侵占的财物",
+      "type": "从轻情节",
+      "description": "在提起公诉前部分退还侵占的本单位财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（六）4.(1)"
+    },
+    {
+      "id": "understanding",
+      "name": "取得本单位谅解",
+      "type": "从轻情节",
+      "description": "取得本单位谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（六）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "职务侵占数额较小（6万元以上不满30万元），且在提起公诉前全部退还侵占的财物并取得本单位谅解的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "取得本单位谅解的"
+    ],
+    "generally_not_apply": [
+      "职务侵占数额巨大（100万元以上）的",
+      "侵占救灾、抢险、扶贫、医疗等特定款物的",
+      "拒不退还侵占的财物的",
+      "曾因职务侵占受过刑事处罚的"
+    ],
+    "never_apply": [
+      "累犯",
+      "职务侵占数额特别巨大（1500万元以上）的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "职务侵占罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "description": "应当并处没收财产"
+    }
+  },
+
+  "notes": [
+    "职务侵占罪与贪污罪的区别在于主体身份：职务侵占罪的主体是公司、企业或者其他单位的人员；贪污罪的主体是国家工作人员和受国家机关、国有公司、企业、事业单位、人民团体委托管理、经营国有财产的人员",
+    "'利用职务上的便利'是指利用自己主管、管理、经手、经办某种财物的权力和方便条件"
+  ]
+}

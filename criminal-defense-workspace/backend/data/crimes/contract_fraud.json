@@ -1,0 +1,219 @@
+{
+  "meta": {
+    "crime_id": "contract_fraud",
+    "crime_name": "合同诈骗罪",
+    "category": "经济犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（四）",
+    "description": "以非法占有为目的，在签订、履行合同过程中，骗取对方当事人财物"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第224条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（四）合同诈骗罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "合同诈骗2万元以上不满20万元",
+      "min_amount": 20000,
+      "max_amount": 200000,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 2000,
+      "fine_max": 20000,
+      "fine_description": "并处或者单处2000元以上2万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "合同诈骗20万元以上不满200万元",
+      "min_amount": 200000,
+      "max_amount": 2000000,
+      "sentence_min": 36,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 5000,
+      "fine_max": 50000,
+      "fine_description": "并处5000元以上5万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "合同诈骗200万元以上",
+      "min_amount": 2000000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 5000,
+      "fine_max": 50000,
+      "fine_description": "并处5000元以上5万元以下罚金",
+      "note": "依法应当判处无期徒刑以上刑罚的除外"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "fraud_amount",
+      "name": "合同诈骗数额",
+      "type": "犯罪数额",
+      "description": "每增加5万元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（四）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "被害人人数",
+      "type": "犯罪对象",
+      "description": "每增加5人",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（四）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "public_funds",
+      "name": "诈骗救灾、抢险、防汛、优抚、扶贫、移民、救济、医疗款物",
+      "type": "犯罪对象",
+      "description": "合同诈骗救灾、扶贫、医疗等特定款物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（四）3.(1)"
+    },
+    {
+      "id": "impersonate_official",
+      "name": "冒充国家机关工作人员、军人",
+      "type": "犯罪手段",
+      "description": "冒充国家机关工作人员、军人等特殊身份签订合同",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（四）3.(1)"
+    },
+    {
+      "id": "fake_organization",
+      "name": "假冒国家机关、社会团体",
+      "type": "犯罪手段",
+      "description": "以虚假的单位或者冒用他人名义签订合同",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（四）3.(1)"
+    },
+    {
+      "id": "fraud_elderly",
+      "name": "诈骗老年人、残疾人",
+      "type": "犯罪对象",
+      "description": "合同诈骗老年人、残疾人的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（四）3.(1)"
+    },
+    {
+      "id": "evade_return",
+      "name": "拒不退还诈骗款",
+      "type": "事后态度",
+      "description": "拒不退还合同诈骗所得的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（四）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "partial_return",
+      "name": "部分退还诈骗款",
+      "type": "从轻情节",
+      "description": "在提起公诉前部分退还合同诈骗所得的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（四）4.(1)"
+    },
+    {
+      "id": "victim_forgiveness",
+      "name": "取得被害人谅解",
+      "type": "从轻情节",
+      "description": "取得被害人谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.40,
+      "recommended": 0.30,
+      "legal_basis": "《江西省细则》（四）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "合同诈骗数额较小（2万元以上不满5万元），且在提起公诉前全部退还诈骗所得并取得被害人谅解的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "取得被害人谅解的"
+    ],
+    "generally_not_apply": [
+      "合同诈骗数额巨大（20万元以上）的",
+      "合同诈骗救灾、扶贫、医疗款物的",
+      "冒充国家机关工作人员、军人的",
+      "假冒国家机关、社会团体的",
+      "合同诈骗老年人、残疾人财物的",
+      "拒不退还诈骗所得的"
+    ],
+    "never_apply": [
+      "累犯",
+      "合同诈骗数额特别巨大（200万元以上）的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "multiplier_min": 0.5,
+      "multiplier_max": 1.0,
+      "min_amount": 2000,
+      "description": "单处罚金，一般为合同诈骗数额的20%以上50%以下，最低不得少于2000元"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 2000,
+          "fine_max": 20000,
+          "description": "判处三年以下有期徒刑的，并处或者单处2000元以上2万元以下罚金"
+        },
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 180,
+          "fine_min": 5000,
+          "fine_max": 50000,
+          "description": "判处三年以上有期徒刑的，并处5000元以上5万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "合同诈骗罪与诈骗罪是特别法与一般法的关系，符合合同诈骗罪构成要件的，应当按照合同诈骗罪定罪处罚",
+    "'以非法占有为目的'的情形包括：（1）明知没有履行合同的能力或者有效的担保，采取下列欺骗手段与他人签订合同，导致财物无法归还的；（2）隐匿合同货物、货款、预付款或者定金、保证金等担保合同履行的财产，拒不返还的；（3）使用被骗货物、货款、预付款或者定金、保证金等担保合同履行的财产进行违法犯罪活动，致使上述财物无法返还的；（4）其他非法占有对方当事人财物的行为"
+  ]
+}

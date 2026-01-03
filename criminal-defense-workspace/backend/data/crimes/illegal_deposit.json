@@ -1,0 +1,212 @@
+{
+  "meta": {
+    "crime_id": "illegal_deposit",
+    "crime_name": "非法吸收公众存款罪",
+    "category": "经济犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二）",
+    "description": "非法吸收公众存款或者变相吸收公众存款，扰乱金融秩序"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第176条",
+    "《最高人民法院关于审理非法集资刑事案件具体应用法律若干问题的解释》（2010年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（二）非法吸收公众存款罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "吸收存款100万元以上不满500万元，或存款对象150人以上不满500人，或给存款人造成直接经济损失50万元以上不满250万元",
+      "min_amount": 1000000,
+      "max_amount": 5000000,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 20000,
+      "fine_max": 200000,
+      "fine_description": "并处2万元以上20万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "吸收存款500万元以上不满5000万元，或存款对象500人以上不满5000人，或给存款人造成直接经济损失250万元以上不满2500万元",
+      "min_amount": 5000000,
+      "max_amount": 50000000,
+      "sentence_min": 36,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "吸收存款5000万元以上，或存款对象5000人以上，或给存款人造成直接经济损失2500万元以上",
+      "min_amount": 50000000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "deposit_amount",
+      "name": "吸收存款数额",
+      "type": "犯罪数额",
+      "description": "每增加100万元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "存款对象人数",
+      "type": "犯罪对象",
+      "description": "每增加50人",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二）1.(2)"
+    },
+    {
+      "id": "economic_loss",
+      "name": "造成直接经济损失数额",
+      "type": "犯罪后果",
+      "description": "每增加50万元",
+      "sentencing_impact": "增加1-2个月刑期",
+      "legal_basis": "《江西省细则》（二）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "violating_regulations",
+      "name": "违反金融管理法规",
+      "type": "违法行为",
+      "description": "违反金融管理法律、法规",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二）3.(1)"
+    },
+    {
+      "id": "public_advertising",
+      "name": "通过公开宣传手段向不特定对象吸收存款",
+      "type": "犯罪手段",
+      "description": "通过媒体、推介会、传单、手机短信等途径向社会公开宣传",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（二）3.(1)"
+    },
+    {
+      "id": "for_illegal_activities",
+      "name": "将吸收的资金用于违法活动",
+      "type": "犯罪目的",
+      "description": "将吸收的资金用于走私、赌博、诈骗等违法犯罪活动",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)"
+    },
+    {
+      "id": "evade_return",
+      "name": "拒不退还吸收的资金",
+      "type": "事后态度",
+      "description": "拒不退还吸收的存款及利息",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "partial_return",
+      "name": "部分退还吸收的存款",
+      "type": "从轻情节",
+      "description": "在提起公诉前部分退还吸收的存款及利息",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）4.(1)"
+    },
+    {
+      "id": "victim_forgiveness",
+      "name": "取得存款人谅解",
+      "type": "从轻情节",
+      "description": "取得存款人谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（二）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "在共同犯罪中起次要或者辅助作用",
+      "type": "共同犯罪",
+      "description": "在共同犯罪中是从犯",
+      "adjustment_min": 0,
+      "adjustment_max": 0.50,
+      "recommended": 0.30,
+      "legal_basis": "《刑法》第27条"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "吸收存款数额较小，且在提起公诉前全部退还吸收的存款及利息的",
+      "在共同犯罪中是从犯，且认罪悔罪态度好的",
+      "取得存款人谅解的"
+    ],
+    "generally_not_apply": [
+      "吸收存款数额巨大（500万元以上）的",
+      "将吸收的资金用于违法活动的",
+      "拒不退还吸收的资金的",
+      "造成严重社会影响的"
+    ],
+    "never_apply": [
+      "累犯",
+      "造成特别重大损失的"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "非法吸收公众存款罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 20000,
+          "fine_max": 200000,
+          "description": "判处三年以下有期徒刑的，并处2万元以上20万元以下罚金"
+        },
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处三年以上有期徒刑的，并处5万元以上50万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "非法吸收公众存款具有四个特征：（1）未经有关部门依法批准或者借用合法经营的形式吸收资金；（2）通过媒体、推介会、传单、手机短信等途径向社会公开宣传；（3）承诺在一定期限内以货币、实物、股权等方式还本付息或者给付回报；（4）向社会公众即社会不特定对象吸收资金",
+    "单位犯本罪的，对单位判处罚金，并对其直接负责的主管人员和其他直接责任人员，依照自然人犯罪的规定处罚"
+  ]
+}

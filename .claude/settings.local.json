@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(timeout:*)",
+      "Bash(ping:*)",
+      "Bash(curl:*)",
+      "Bash(start criminal-defense-workspace/frontend/index.html)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(start index.html)",
+      "Bash(start index_v2.html)",
+      "Bash(start index_v3.html)",
+      "Bash(start index_v4.html)",
+      "Bash(netstat:*)",
+      "Bash(start:*)"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "crime_id": "drug_trafficking",
+  "case_data": {
+    "drug_amount": 5,
+    "mitigating_factors": [
+      {"id": "minor_role"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

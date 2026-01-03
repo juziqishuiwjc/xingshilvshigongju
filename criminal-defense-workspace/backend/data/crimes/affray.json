@@ -1,0 +1,199 @@
+{
+  "meta": {
+    "crime_id": "affray",
+    "crime_name": "寻衅滋事罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十八）",
+    "description": "随意殴打他人，情节恶劣；追逐、拦截、辱骂、恐吓他人，情节恶劣；强拿硬要或者任意损毁、占用公私财物，情节严重；在公共场所起哄闹事，造成公共场所秩序严重混乱"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第293条",
+    "《最高人民法院、最高人民检察院关于办理寻衅滋事刑事案件适用法律若干问题的解释》（2013年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十八）寻衅滋事罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "寻衅滋事一次，尚未造成严重后果",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_min": 1000,
+      "fine_max": 10000,
+      "fine_description": "并处1000元以上1万元以下罚金"
+    },
+    {
+      "level": "严重破坏社会秩序",
+      "level_code": "serious_disorder",
+      "description": "纠集他人3次以上寻衅滋事，严重破坏社会秩序",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 60,
+      "sentence_max": 84,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 5000,
+      "fine_max": 50000,
+      "fine_description": "并处5000元以上5万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "affray_count",
+      "name": "寻衅滋事次数",
+      "type": "犯罪次数",
+      "description": "每增加一次寻衅滋事",
+      "sentencing_impact": "增加3-6个月刑期",
+      "legal_basis": "《江西省细则》（十八）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "被害人人数",
+      "type": "犯罪情节",
+      "description": "每增加一人",
+      "sentencing_impact": "增加1-3个月刑期",
+      "legal_basis": "《江西省细则》（十八）1.(2)"
+    },
+    {
+      "id": "property_loss",
+      "name": "财产损失",
+      "type": "犯罪后果",
+      "description": "强拿硬要财物每满1000元或任意损毁财物每满2000元",
+      "sentencing_impact": "增加1个月刑期",
+      "legal_basis": "《江西省细则》（十八）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "use_weapon",
+      "name": "持凶器随意殴打他人",
+      "type": "犯罪手段",
+      "description": "持凶器随意殴打他人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十八）3.(1)"
+    },
+    {
+      "id": "gang_organized",
+      "name": "组织、纠集他人寻衅滋事",
+      "type": "犯罪方式",
+      "description": "组织、纠集他人寻衅滋事",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十八）3.(1)"
+    },
+    {
+      "id": "multiple_assault",
+      "name": "多次随意殴打他人",
+      "type": "犯罪次数",
+      "description": "多次随意殴打他人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十八）3.(1)"
+    },
+    {
+      "id": "assault_vulnerable",
+      "name": "针对未成年人、老年人、残疾人等弱势人员实施",
+      "type": "犯罪对象",
+      "description": "针对未成年人、老年人、残疾人等弱势人员实施寻衅滋事",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十八）3.(1)"
+    },
+    {
+      "id": "public_place",
+      "name": "在公共场所随意殴打他人，造成公共场所秩序严重混乱",
+      "type": "犯罪地点",
+      "description": "在公共场所随意殴打他人，造成公共场所秩序严重混乱",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十八）3.(1)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "victim_fault",
+      "name": "被害人对引发犯罪存在过错或对矛盾激化负有主要责任",
+      "type": "从轻情节",
+      "description": "被害人对引发犯罪存在过错或对矛盾激化负有主要责任",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十八）4.(1)"
+    },
+    {
+      "id": "minor_compensation",
+      "name": "积极赔偿被害人损失并取得谅解",
+      "type": "从轻情节",
+      "description": "积极赔偿被害人损失并取得谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十八）4.(2)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "积极赔偿被害人损失，取得被害人谅解的",
+      "被害人对引发犯罪存在过错或对矛盾激化负有主要责任的",
+      "犯罪情节较轻，且认罪悔罪态度好的"
+    ],
+    "generally_not_apply": [
+      "持凶器随意殴打他人的",
+      "组织、纠集他人寻衅滋事的",
+      "多次随意殴打他人的",
+      "针对未成年人、老年人、残疾人等弱势人员实施的",
+      "在公共场所随意殴打他人，造成公共场所秩序严重混乱的"
+    ],
+    "never_apply": [
+      "累犯"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "寻衅滋事罪不适用单处罚金"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 1000,
+          "fine_max": 10000,
+          "description": "判处三年以下有期徒刑的，一般并处1000元以上1万元以下罚金"
+        },
+        {
+          "sentence_range_min": 60,
+          "sentence_range_max": 84,
+          "fine_min": 5000,
+          "fine_max": 50000,
+          "description": "判处五年以上有期徒刑的，一般并处5000元以上5万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "notes": [
+    "寻衅滋事罪的4种行为类型：（1）随意殴打他人；（2）追逐、拦截、辱骂、恐吓他人；（3）强拿硬要或任意损毁、占用公私财物；（4）在公共场所起哄闹事",
+    "纠集他人3次以上寻衅滋事，严重破坏社会秩序的，处5年以上10年以下有期徒刑",
+    "已满14周岁不满16周岁的人实施寻衅滋事行为的，不以寻衅滋事罪定罪处罚"
+  ]
+}

@@ -1,0 +1,299 @@
+{
+  "meta": {
+    "crime_id": "theft",
+    "crime_name": "盗窃罪",
+    "category": "财产犯罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十一）",
+    "description": "盗窃公私财物，数额较大的，或者多次盗窃、入户盗窃、携带凶器盗窃、扒窃的"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第264条",
+    "《最高人民法院、最高人民检察院关于办理盗窃刑事案件适用法律若干问题的解释》（2013年）",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十一）盗窃罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "数额较大",
+      "level_code": "large",
+      "description": "盗窃1500元以上不满5万元",
+      "min_amount": 1500,
+      "max_amount": 50000,
+      "sentence_min": 0,
+      "sentence_max": 36,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 1000,
+      "fine_max": 60000,
+      "fine_description": "并处1000元以上6万元以下罚金"
+    },
+    {
+      "level": "数额巨大",
+      "level_code": "huge",
+      "description": "盗窃5万元以上不满40万元",
+      "min_amount": 50000,
+      "max_amount": 400000,
+      "sentence_min": 36,
+      "sentence_max": 120,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 5000,
+      "fine_max": 200000,
+      "fine_description": "并处5000元以上20万元以下罚金"
+    },
+    {
+      "level": "数额特别巨大",
+      "level_code": "extra_huge",
+      "description": "盗窃40万元以上",
+      "min_amount": 400000,
+      "max_amount": null,
+      "sentence_min": 120,
+      "sentence_max": 180,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_min": 50000,
+      "fine_max": 500000,
+      "fine_description": "并处5万元以上50万元以下罚金"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "multiple_theft",
+      "name": "2年内3次盗窃",
+      "type": "入罪条件",
+      "description": "2年内盗窃3次以上的",
+      "sentencing_impact": "作为入罪条件，与数额标准并列",
+      "legal_basis": "《刑法》第264条，《江西省细则》（十一）1.(1)"
+    },
+    {
+      "id": "break_in",
+      "name": "入户盗窃",
+      "type": "入罪条件",
+      "description": "非法进入供他人家庭生活，与外界相对隔离的住所盗窃",
+      "sentencing_impact": "作为入罪条件，与数额标准并列",
+      "legal_basis": "《刑法》第264条"
+    },
+    {
+      "id": "carry_weapon",
+      "name": "携带凶器盗窃",
+      "type": "入罪条件",
+      "description": "携带枪支、爆炸物、管制刀具等国家禁止个人携带的器械盗窃，或者为了实施犯罪携带其他足以危害他人人身安全的器械盗窃",
+      "sentencing_impact": "作为入罪条件，与数额标准并列",
+      "legal_basis": "《刑法》第264条"
+    },
+    {
+      "id": "pickpocket",
+      "name": "扒窃",
+      "type": "入罪条件",
+      "description": "在公共场所或者公共交通工具上盗窃他人随身携带的财物",
+      "sentencing_impact": "作为入罪条件，与数额标准并列",
+      "legal_basis": "《刑法》第264条"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "multiple_with_amount",
+      "name": "多次盗窃且数额较大",
+      "type": "从重情节",
+      "description": "具有多次盗窃、入户盗窃、携带凶器盗窃、扒窃情形之一，且数额达到较大以上",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）4.(1)",
+      "notes": "已确定为犯罪构成事实的除外"
+    },
+    {
+      "id": "destructive_method",
+      "name": "采用破坏性手段造成其他财物损毁",
+      "type": "从重情节",
+      "description": "采用破坏性手段盗窃造成公私财物损毁",
+      "adjustment_min": 0.10,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）4.(2)"
+    },
+    {
+      "id": "crime_for_gambling",
+      "name": "为吸毒、赌博等违法活动而盗窃",
+      "type": "从重情节",
+      "description": "为吸毒、赌博等违法犯罪活动而盗窃",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十一）4.(3)"
+    },
+    {
+      "id": "stealing_special_funds",
+      "name": "盗窃救灾、抢险、防汛、优抚、扶贫、移民、救济款物",
+      "type": "从重情节",
+      "description": "盗窃救灾、抢险、防汛、优抚、扶贫、移民、救济款物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）1.(2)"
+    },
+    {
+      "id": "stealing_from_vulnerable",
+      "name": "盗窃残疾人、孤寡老人、丧失劳动能力人的财物",
+      "type": "从重情节",
+      "description": "盗窃残疾人、孤寡老人或者丧失劳动能力人的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）1.(2)"
+    },
+    {
+      "id": "stealing_from_hospital",
+      "name": "在医院盗窃病人或者其亲友财物",
+      "type": "从重情节",
+      "description": "在医院盗窃病人或者其亲友的财物",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）1.(2)"
+    },
+    {
+      "id": "causing_serious_consequences",
+      "name": "因盗窃造成严重后果",
+      "type": "从重情节",
+      "description": "因盗窃造成严重后果（如造成被害人自杀、精神失常等）",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）1.(2)"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "financial_hardship",
+      "name": "因生活所迫、学习、治病急需而盗窃",
+      "type": "从轻情节",
+      "description": "因生活所迫、学习、治病急需而实施盗窃",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十一）5.(1)"
+    },
+    {
+      "id": "return_before_detection",
+      "name": "案发前主动将赃物放回原处或归还被害人",
+      "type": "从轻情节",
+      "description": "在案发前主动将赃物放回原处或者归还被害人",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）5.(2)"
+    },
+    {
+      "id": "family_theft_with_forgiveness",
+      "name": "盗窃家庭成员或者近亲属的财物，获得谅解",
+      "type": "从轻情节",
+      "description": "盗窃家庭成员或者近亲属的财物，获得谅解",
+      "adjustment_min": 0.20,
+      "adjustment_max": 0.50,
+      "recommended": 0.35,
+      "can_exempt": true,
+      "legal_basis": "《江西省细则》（十一）5.(3)",
+      "notes": "一般可以不认为是犯罪；追究刑事责任的，应当减少基准刑的20%-50%"
+    },
+    {
+      "id": "minor_accomplice",
+      "name": "共同犯罪中没有参与分赃或者获赃较少",
+      "type": "从轻情节",
+      "description": "在共同犯罪中没有参与分赃或者获赃较少",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十一）9.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "因生活所迫、学习、治病急需而盗窃的",
+      "案发前主动将赃款赃物归还的",
+      "共同犯罪中没有参与分赃或者获赃较少的从犯",
+      "积极退赔全部或大部分赃款赃物，或者取得被害人谅解的",
+      "盗窃家庭成员或者近亲属的财物，需要追究刑事责任的",
+      "被告人是在校学生，且系初犯、偶犯的"
+    ],
+    "generally_not_apply": [
+      "具有多次盗窃、入户盗窃、携带凶器盗窃、扒窃情形之一，且犯罪数额达到较大以上的",
+      "教唆、组织、控制未成年人、残疾人盗窃的",
+      "为吸毒、赌博等违法犯罪活动而盗窃或者将赃款赃物用于违法犯罪活动的",
+      "在医院盗窃病人或者其亲友财物的",
+      "曾因盗窃受过刑事处罚或者一年内受过行政拘留的",
+      "有能力但拒不退赃或者赔偿损失的"
+    ],
+    "never_apply": [
+      "累犯和犯罪集团的首要分子"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": true,
+      "multiplier_min": 1.0,
+      "multiplier_max": 2.0,
+      "min_amount": 2000,
+      "description": "单处罚金，一般应在盗窃数额一倍以上二倍以下判处，最低不得少于二千元"
+    },
+    "combined_fine": {
+      "ranges": [
+        {
+          "sentence_range_min": 0,
+          "sentence_range_max": 36,
+          "fine_min": 1000,
+          "fine_max": 60000,
+          "description": "判处三年以下有期徒刑、拘役或者管制的，一般并处一千元以上六万元以下罚金"
+        },
+        {
+          "sentence_range_min": 36,
+          "sentence_range_max": 120,
+          "fine_min": 5000,
+          "fine_max": 200000,
+          "description": "判处三年以上十年以下有期徒刑的，一般并处五千元以上二十万元以下罚金"
+        },
+        {
+          "sentence_range_min": 120,
+          "sentence_range_max": 180,
+          "fine_min": 50000,
+          "fine_max": 500000,
+          "description": "判处十年以上有期徒刑的，一般并处五万元以上五十万元以下罚金"
+        }
+      ]
+    }
+  },
+
+  "sentence_calculation": {
+    "amount_increments": [
+      {
+        "level": "数额较大",
+        "increment_per_month": 2000,
+        "description": "犯罪数额每增加2000元，增加1个月刑期"
+      },
+      {
+        "level": "数额巨大",
+        "increment_per_month": 5000,
+        "description": "犯罪数额每增加5000元，增加1个月刑期"
+      },
+      {
+        "level": "数额特别巨大",
+        "increment_per_month": 40000,
+        "description": "犯罪数额每增加40000元，增加1个月刑期"
+      }
+    ]
+  },
+
+  "notes": [
+    "盗窃未遂，具有下列情形之一的，应当依法追究刑事责任：以数额巨大的财物为盗窃目标的；以珍贵文物为盗窃目标的；其他情节严重的情形",
+    "盗窃违禁品，按盗窃罪处理的，不计数额，根据情节轻重量刑",
+    "盗窃文物，应当分别认定为刑法第二百六十四条规定的'数额较大''数额巨大''数额特别巨大'",
+    "2年内多次盗窃，数额达到较大以上的，以盗窃数额确定量刑起点，盗窃次数可以作为调节基准刑的量刑情节；数额未达到较大的，以盗窃次数确定量刑起点，超过三次的次数作为增加刑罚量的事实"
+  ]
+}

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>刑事辩护工作站 - 多罪名量刑计算器 | 王吉成律师</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+        }
+        .legal-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #2563eb 100%);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .result-box {
+            background: linear-gradient(to bottom right, #f8fafc, #f1f5f9);
+        }
+        .checkbox-custom:checked {
+            background-color: #1e3a8a;
+            border-color: #1e3a8a;
+        }
+        .loading-spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #1e3a8a;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- 顶部导航栏 -->
+    <nav class="legal-gradient text-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3" />
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold">刑事辩护工作站</h1>
+                        <p class="text-xs text-blue-200">支持23个罪名的智能量刑计算</p>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <span class="text-sm text-blue-100">王吉成律师 | 江西吉泰律师事务所</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- 页面标题 -->
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-2">多罪名量刑计算器</h2>
+            <p class="text-gray-600">根据《中华人民共和国刑法》及《江西省高级人民法院实施细则》计算</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- 左侧：输入表单 -->
+            <div class="bg-white rounded-lg card-shadow p-6">
+                <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                    <svg class="h-5 w-5 mr-2 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    案件信息录入
+                </h3>
+
+                <form id="sentencingForm" class="space-y-6">
+                    <!-- 罪名选择 -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-2">
+                            选择罪名<span class="text-red-500">*</span>
+                        </label>
+                        <select id="crimeSelect" name="crimeSelect" required
+                                class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                            <option value="">-- 请选择罪名 --</option>
+                        </select>
+                    </div>
+
+                    <!-- 动态表单容器 -->
+                    <div id="dynamicFormContainer"></div>
+
+                    <!-- 提交按钮 -->
+                    <div class="pt-4">
+                        <button type="submit" id="calculateBtn"
+                                class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-900 hover:bg-blue-800 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-900 transition-colors">
+                            <svg class="h-5 w-5 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                            </svg>
+                            计算量刑
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- 右侧：计算结果 -->
+            <div class="bg-white rounded-lg card-shadow p-6">
+                <h3 class="text-lg font-semibold text-gray-900 mb-4 flex items-center">
+                    <svg class="h-5 w-5 mr-2 text-blue-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                    量刑结果
+                </h3>
+
+                <div id="resultContainer" class="hidden">
+                    <!-- 刑期结果 -->
+                    <div class="result-box rounded-lg p-5 mb-6">
+                        <div class="grid grid-cols-1 gap-4">
+                            <div class="border-b border-gray-200 pb-3">
+                                <p class="text-sm text-gray-600 mb-1">基准刑期</p>
+                                <p id="baseSentence" class="text-2xl font-bold text-gray-900"></p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600 mb-1">调整后刑期</p>
+                                <p id="adjustedSentence" class="text-3xl font-bold text-blue-900"></p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600 mb-1">罚金</p>
+                                <p id="fineRange" class="text-lg font-semibold text-gray-800"></p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600 mb-1">缓刑可能性</p>
+                                <p id="probationPossibility" class="text-lg font-semibold text-gray-800"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 法律依据 -->
+                    <div class="mb-6">
+                        <h4 class="text-sm font-semibold text-gray-900 mb-3">📖 法律依据</h4>
+                        <div id="legalBasis" class="bg-blue-50 rounded-lg p-4 space-y-2"></div>
+                    </div>
+
+                    <!-- 计算过程 -->
+                    <div>
+                        <h4 class="text-sm font-semibold text-gray-900 mb-3">📊 计算过程</h4>
+                        <div id="calculationProcess" class="bg-gray-50 rounded-lg p-4 text-sm text-gray-700 whitespace-pre-line font-mono"></div>
+                    </div>
+                </div>
+
+                <!-- 空状态 -->
+                <div id="emptyState" class="text-center py-12">
+                    <svg class="mx-auto h-16 w-16 text-gray-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                    </svg>
+                    <p class="mt-4 text-gray-500">请选择罪名并填写案件信息后点击"计算量刑"按钮</p>
+                </div>
+
+                <!-- 加载状态 -->
+                <div id="loadingState" class="hidden text-center py-12">
+                    <div class="loading-spinner mx-auto"></div>
+                    <p class="mt-4 text-gray-500">正在计算量刑结果...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 免责声明 -->
+        <div class="mt-8 bg-yellow-50 border border-yellow-200 rounded-lg p-4">
+            <div class="flex">
+                <svg class="h-5 w-5 text-yellow-600 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                </svg>
+                <div class="ml-3">
+                    <h4 class="text-sm font-semibold text-yellow-800">免责声明</h4>
+                    <p class="mt-1 text-xs text-yellow-700">
+                        本工具提供的量刑计算结果仅供参考，不构成法律意见。实际量刑结果由法院根据案件具体情况依法判决。
+                        重大案件建议咨询专业律师。联系电话：183-0796-5661（王吉成律师）
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t border-gray-200 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="text-sm text-gray-500">
+                    © 2025 王吉成律师 | 江西吉泰律师事务所
+                </div>
+                <div class="mt-4 md:mt-0 text-sm text-gray-500">
+                    地址：江西省吉安市吉州区平园路9号金光道大厦19楼
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const API_BASE_URL = 'http://127.0.0.1:8000';
+        let crimesData = [];
+
+        // 加载所有罪名
+        async function loadCrimes() {
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/crimes`);
+                const data = await response.json();
+                crimesData = data.crimes;
+
+                // 填充下拉菜单
+                const select = document.getElementById('crimeSelect');
+                crimesData.forEach(crime => {
+                    const option = document.createElement('option');
+                    option.value = crime.id;
+                    option.textContent = `${crime.name} (${crime.category})`;
+                    select.appendChild(option);
+                });
+            } catch (error) {
+                console.error('加载罪名失败:', error);
+                alert('加载罪名列表失败，请确保后端服务已启动');
+            }
+        }
+
+        // 罪名特定表单配置
+        const crimeForms = {
+            // 交通犯罪
+            'dangerous_driving': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">醉酒驾驶类型</label>
+                    <select id="bac_level" name="bac_level" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="drunk">醉酒驾驶（≥80mg/100ml）</option>
+                        <option value="pursuit">追逐竞驶，情节恶劣</option>
+                    </select>
+                </div>
+            `,
+            'traffic_offense': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">死亡人数</label>
+                    <input type="number" id="death_count" name="death_count" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">重伤人数</label>
+                    <input type="number" id="serious_injury" name="serious_injury" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">事故责任</label>
+                    <select id="responsibility" name="responsibility" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="all">全部责任</option>
+                        <option value="full">主要责任</option>
+                        <option value="equal">同等责任</option>
+                        <option value="secondary">次要责任</option>
+                    </select>
+                </div>
+            `,
+
+            // 侵犯人身权利罪
+            'intentional_injury': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">伤害程度</label>
+                    <select id="injury_level" name="injury_level" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="minor">轻伤</option>
+                        <option value="serious">重伤</option>
+                        <option value="death">死亡</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">被害人数</label>
+                    <input type="number" id="victim_count" name="victim_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'robbery': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">抢劫金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">被害人数</label>
+                    <input type="number" id="victim_count" name="victim_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'rape': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">被害人数</label>
+                    <input type="number" id="victim_count" name="victim_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="underage_victim" name="underage_victim" class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">奸淫幼女（从重处罚）</span>
+                    </label>
+                </div>
+            `,
+            'unlawful_detention': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">拘禁时长（小时）</label>
+                    <input type="number" id="detention_duration_hours" name="detention_duration_hours" value="24" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">被害人数</label>
+                    <input type="number" id="victim_count" name="victim_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+
+            // 财产犯罪
+            'theft': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">盗窃金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" required class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'fraud': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">诈骗金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="is_telecom_fraud" name="is_telecom_fraud" class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">电信网络诈骗</span>
+                    </label>
+                </div>
+            `,
+            'extortion': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">敲诈金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'snatch': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">抢夺金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="is_vehicle_snatch" name="is_vehicle_snatch" class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">抢夺驾驶车辆（从重处罚）</span>
+                    </label>
+                </div>
+            `,
+
+            // 经济犯罪
+            'contract_fraud': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">合同诈骗金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'credit_card_fraud': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">信用卡诈骗金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="is_malicious_overdue" name="is_malicious_overdue" class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">恶意透支（否则为伪造/冒用卡）</span>
+                    </label>
+                </div>
+            `,
+            'fundraising_fraud': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">集资诈骗金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'illegal_deposit': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">吸收金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">受害人数</label>
+                    <input type="number" id="victim_count" name="victim_count" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'embezzlement': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">职务侵占金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+
+            // 妨害社会管理秩序罪
+            'affray': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">行为类型</label>
+                    <select id="behavior_type" name="behavior_type" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="assault">随意殴打他人</option>
+                        <option value="chase">追逐、拦截、辱骂、恐吓他人</option>
+                        <option value="damage">强拿硬要或任意损毁、占用公私财物</option>
+                        <option value="disorder">在公共场所起哄闹事</option>
+                    </select>
+                </div>
+            `,
+            'gathering_affray': `
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="is_first_time" name="is_first_time" checked class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">首次参加（从轻处罚）</span>
+                    </label>
+                </div>
+            `,
+            'drug_trafficking': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">毒品类型</label>
+                    <select id="drug_type" name="drug_type" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="meth">冰毒（甲基苯丙胺）</option>
+                        <option value="heroin">海洛因</option>
+                        <option value="other">其他毒品</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">毒品数量（克）</label>
+                    <input type="number" id="drug_amount" name="drug_amount" value="0" min="0" step="0.1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'sheltering_drug_users': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">容留人数</label>
+                    <input type="number" id="prostitute_count" name="prostitute_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">容留次数</label>
+                    <input type="number" id="incident_count" name="incident_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'illegal_drug_possession': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">毒品类型</label>
+                    <select id="drug_type" name="drug_type" class="focus:ring-blue-900 focus:border-blue-900 block w-full pl-3 pr-10 py-2 text-base border-gray-300 sm:text-sm rounded-md">
+                        <option value="meth">冰毒（甲基苯丙胺）</option>
+                        <option value="heroin">海洛因</option>
+                        <option value="other">其他毒品</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">持有数量（克）</label>
+                    <input type="number" id="drug_amount" name="drug_amount" value="0" min="0" step="0.1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'conceal_gains': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">犯罪所得金额（元）</label>
+                    <input type="number" id="crime_amount" name="crime_amount" value="0" min="0" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `,
+            'obstructing_public_service': `
+                <div>
+                    <label class="flex items-center">
+                        <input type="checkbox" id="assault_police" name="assault_police" class="checkbox-custom h-4 w-4 text-blue-900 border-gray-300 rounded">
+                        <span class="ml-2 text-sm text-gray-900">暴力袭击警察（从重处罚）</span>
+                    </label>
+                </div>
+            `,
+            'soliciting_prostitution': `
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">卖淫人数</label>
+                    <input type="number" id="prostitute_count" name="prostitute_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">次数</label>
+                    <input type="number" id="incident_count" name="incident_count" value="1" min="1" class="focus:ring-blue-900 focus:border-blue-900 block w-full sm:text-sm border-gray-300 rounded-md p-2 border">
+                </div>
+            `
+        };
+
+        // 罪名选择变化时更新表单
+        document.getElementById('crimeSelect').addEventListener('change', function() {
+            const crimeId = this.value;
+            const container = document.getElementById('dynamicFormContainer');
+
+            if (crimeId && crimeForms[crimeId]) {
+                container.innerHTML = crimeForms[crimeId];
+            } else {
+                container.innerHTML = '<p class="text-sm text-gray-500">请选择一个罪名</p>';
+            }
+        });
+
+        // 表单提交处理
+        document.getElementById('sentencingForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const crimeId = document.getElementById('crimeSelect').value;
+            if (!crimeId) {
+                alert('请选择罪名');
+                return;
+            }
+
+            // 收集表单数据
+            const caseData = {};
+            const formData = new FormData(e.target);
+
+            for (let [key, value] of formData.entries()) {
+                if (key === 'crimeSelect') continue;
+
+                // 处理不同类型的输入
+                const element = document.querySelector(`[name="${key}"]`);
+                if (element) {
+                    if (element.type === 'checkbox') {
+                        caseData[key] = element.checked;
+                    } else if (element.type === 'number') {
+                        caseData[key] = parseFloat(value) || 0;
+                    } else {
+                        caseData[key] = value;
+                    }
+                }
+            }
+
+            // 显示加载状态
+            document.getElementById('emptyState').classList.add('hidden');
+            document.getElementById('resultContainer').classList.add('hidden');
+            document.getElementById('loadingState').classList.remove('hidden');
+
+            try {
+                const response = await fetch(`${API_BASE_URL}/api/sentencing/calculate`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        crime_id: crimeId,
+                        case_data: caseData
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error('计算请求失败');
+                }
+
+                const result = await response.json();
+
+                // 显示结果
+                document.getElementById('baseSentence').textContent = result.base_sentence;
+                document.getElementById('adjustedSentence').textContent = result.adjusted_sentence;
+                document.getElementById('fineRange').textContent = result.fine_range;
+                document.getElementById('probationPossibility').textContent = result.probation_possibility;
+
+                // 法律依据
+                const legalBasisHtml = result.legal_basis.map(basis =>
+                    `<p class="text-sm text-gray-700">• ${basis}</p>`
+                ).join('');
+                document.getElementById('legalBasis').innerHTML = legalBasisHtml;
+
+                // 计算过程
+                document.getElementById('calculationProcess').textContent = result.calculation_process;
+
+                // 隐藏加载状态，显示结果
+                document.getElementById('loadingState').classList.add('hidden');
+                document.getElementById('resultContainer').classList.remove('hidden');
+
+            } catch (error) {
+                console.error('计算错误:', error);
+                document.getElementById('loadingState').classList.add('hidden');
+                alert('计算失败：' + error.message + '\n请确保后端服务已启动');
+            }
+        });
+
+        // 页面加载时获取罪名列表
+        window.addEventListener('load', function() {
+            loadCrimes();
+            console.log('刑事辩护工作站已加载');
+            console.log('后端API地址:', API_BASE_URL);
+        });
+    </script>
+</body>
+</html>

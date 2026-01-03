@@ -1,0 +1,12 @@
+{
+  "crime_id": "fraud",
+  "case_data": {
+    "crime_amount": 8000,
+    "is_telecom_fraud": true,
+    "mitigating_factors": [
+      {"id": "surrender", "subtype": "surrender_after_detected"}
+    ],
+    "aggravating_factors": []
+  },
+  "province": "江西省"
+}

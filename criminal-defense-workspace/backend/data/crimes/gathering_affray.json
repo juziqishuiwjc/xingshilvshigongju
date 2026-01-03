@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "crime_id": "gathering_affray",
+    "crime_name": "聚众斗殴罪",
+    "category": "妨害社会管理秩序罪",
+    "effective_date": "2022-11-23",
+    "source": "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十九）",
+    "description": "组织、策划、指挥聚众斗殴或者积极参加聚众斗殴"
+  },
+
+  "legal_basis": [
+    "《中华人民共和国刑法》第292条",
+    "《江西省高级人民法院关于常见犯罪的量刑指导意见实施细则》（十九）聚众斗殴罪"
+  ],
+
+  "sentencing_ranges": [
+    {
+      "level": "基本刑",
+      "level_code": "basic",
+      "description": "聚众斗殴一次，未造成严重后果",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 0,
+      "sentence_max": 24,
+      "sentence_unit": "月",
+      "base_sentence_method": "lower_third",
+      "fine_description": "一般不并处罚金"
+    },
+    {
+      "level": "4种加重情形",
+      "level_code": "aggravated",
+      "description": "（1）多次聚众斗殴；（2）聚众斗殴人数多，规模大，社会影响恶劣；（3）在公共场所或者交通要道聚众斗殴，造成社会秩序严重混乱；（4）持械聚众斗殴",
+      "min_amount": null,
+      "max_amount": null,
+      "sentence_min": 36,
+      "sentence_max": 60,
+      "sentence_unit": "月",
+      "base_sentence_method": "median",
+      "fine_description": "3年以上5年以下有期徒刑"
+    }
+  ],
+
+  "special_circumstances": [
+    {
+      "id": "affray_count",
+      "name": "聚众斗殴次数",
+      "type": "犯罪次数",
+      "description": "每增加一次聚众斗殴",
+      "sentencing_impact": "增加6-12个月刑期",
+      "legal_basis": "《江西省细则》（十九）1.(2)"
+    },
+    {
+      "id": "participant_count",
+      "name": "参与人数",
+      "type": "犯罪情节",
+      "description": "每增加5人",
+      "sentencing_impact": "增加3-6个月刑期",
+      "legal_basis": "《江西省细则》（十九）1.(2)"
+    },
+    {
+      "id": "victim_count",
+      "name": "致伤人数",
+      "type": "犯罪后果",
+      "description": "每增加轻伤一人，增加3-6个月；每增加重伤一人，增加12-24个月",
+      "sentencing_impact": "按伤情递增",
+      "legal_basis": "《江西省细则》（十九）1.(2)"
+    }
+  ],
+
+  "aggravating_factors": [
+    {
+      "id": "organize_gang",
+      "name": "组织、策划、指挥聚众斗殴",
+      "type": "犯罪地位",
+      "description": "组织、策划、指挥聚众斗殴的首要分子",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十九）3.(1)"
+    },
+    {
+      "id": "active_participant",
+      "name": "积极参加聚众斗殴",
+      "type": "犯罪地位",
+      "description": "积极参加聚众斗殴",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十九）3.(1)"
+    },
+    {
+      "id": "use_weapon",
+      "name": "持械聚众斗殴",
+      "type": "犯罪手段",
+      "description": "持械聚众斗殴",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十九）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    },
+    {
+      "id": "public_place",
+      "name": "在公共场所或者交通要道聚众斗殴",
+      "type": "犯罪地点",
+      "description": "在公共场所或者交通要道聚众斗殴，造成社会秩序严重混乱",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十九）3.(1)",
+      "probation_impact": "一般不适用缓刑"
+    }
+  ],
+
+  "mitigating_factors": [
+    {
+      "id": "victim_fault",
+      "name": "被害人对引发犯罪存在过错",
+      "type": "从轻情节",
+      "description": "被害人对引发犯罪存在过错或对矛盾激化负有主要责任",
+      "adjustment_min": 0,
+      "adjustment_max": 0.20,
+      "recommended": 0.15,
+      "legal_basis": "《江西省细则》（十九）4.(1)"
+    },
+    {
+      "id": "compensation",
+      "name": "积极赔偿被害人损失并取得谅解",
+      "type": "从轻情节",
+      "description": "积极赔偿被害人损失并取得谅解",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十九）4.(2)"
+    },
+    {
+      "id": "minor_participant",
+      "name": "受他人胁迫、诱骗参加聚众斗殴",
+      "type": "从轻情节",
+      "description": "受他人胁迫、诱骗参加聚众斗殴，且不是组织者、策划者",
+      "adjustment_min": 0,
+      "adjustment_max": 0.30,
+      "recommended": 0.20,
+      "legal_basis": "《江西省细则》（十九）4.(3)"
+    }
+  ],
+
+  "probation_rules": {
+    "may_apply": [
+      "被害人对引发犯罪存在过错或对矛盾激化负有主要责任的",
+      "积极赔偿被害人损失，取得被害人谅解的",
+      "受他人胁迫、诱骗参加聚众斗殴，且不是组织者、策划者的",
+      "犯罪情节较轻，且认罪悔罪态度好的"
+    ],
+    "generally_not_apply": [
+      "组织、策划、指挥聚众斗殴的首要分子",
+      "持械聚众斗殴的",
+      "在公共场所或者交通要道聚众斗殴，造成社会秩序严重混乱的",
+      "多次聚众斗殴的"
+    ],
+    "never_apply": [
+      "累犯",
+      "聚众斗殴致人重伤、死亡的（转化为故意伤害罪、故意杀人罪）"
+    ]
+  },
+
+  "fine_rules": {
+    "single_fine": {
+      "enabled": false,
+      "description": "聚众斗殴罪一般不单处罚金"
+    },
+    "combined_fine": {
+      "description": "聚众斗殴罪一般不并处罚金，特殊情况除外"
+    }
+  },
+
+  "notes": [
+    "聚众斗殴，致人重伤、死亡的，依照故意伤害罪、故意杀人罪定罪处罚",
+    "'首要分子'是指组织、策划、指挥聚众斗殴的人",
+    "'积极参加者'是指除首要分子外，在聚众斗殴中发挥主要作用或者直接致伤、致死他人的人",
+    "多次聚众斗殴是指3次以上聚众斗殴"
+  ]
+}
